@@ -127,6 +127,14 @@
     .sources li { margin-bottom: 4px; }
     .disc { font-family: var(--sans); font-size: 0.82rem; color: var(--muted); margin-top: 20px; }
 
+    .tl { list-style: none; margin: 24px 0 8px; padding: 0; border-left: 3px solid var(--line); font-family: var(--sans); }
+    .tl li { position: relative; padding: 0 0 18px 22px; margin: 0; }
+    .tl li::before { content: ""; position: absolute; left: -9px; top: 6px; width: 15px; height: 15px; border-radius: 50%; background: var(--blue); }
+    .tl li.hl::before { background: var(--copper); }
+    .tl b { display: block; font-family: var(--display); color: var(--navy); }
+    .tl li.hl b { color: var(--copper); }
+    .tl span { font-size: 0.98rem; color: var(--ink); }
+    .small-note { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); }
     footer { background: #0B1222; color: rgba(255,255,255,0.55); font-family: var(--sans); font-size: 0.88rem; padding: 28px 20px 36px; margin-top: 40px; }
     footer .in { max-width: 1080px; margin: 0 auto; }
     footer a { color: rgba(255,255,255,0.75); }
@@ -170,30 +178,13 @@
     <h2>O que diz a Emenda Constitucional 141/2026</h2>
     <p>A emenda mudou o art. 7º da Constituição. O inciso XIII passou a limitar o trabalho normal a 8 horas por dia e 40 por semana, e o inciso XV garante 2 dias de repouso semanal remunerado, um deles preferencialmente aos domingos. O texto foi publicado em 16 de outubro de 2026, e a redução acontece em duas etapas (art. 6º).</p>
 
-    <figure>
-      <svg viewBox="0 0 720 190" role="img" aria-labelledby="t1">
-        <title id="t1">Linha do tempo: emenda em 16/10/2026, regulamentação em novembro, 42 horas em 16/12/2026 e 40 horas em 16/12/2027</title>
-        <line x1="40" y1="70" x2="680" y2="70" stroke="#CBD5E1" stroke-width="4"/>
-        <circle cx="60" cy="70" r="10" fill="#1E3A8A"/>
-        <circle cx="250" cy="70" r="10" fill="#1E3A8A"/>
-        <circle cx="440" cy="70" r="13" fill="#B45309"/>
-        <circle cx="660" cy="70" r="10" fill="#0F172A"/>
-        <text x="60" y="40" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="700" font-size="15" fill="#0F172A">16/10/2026</text>
-        <text x="250" y="40" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="700" font-size="15" fill="#0F172A">Novembro</text>
-        <text x="440" y="40" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="800" font-size="16" fill="#B45309">16/12/2026</text>
-        <text x="660" y="40" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="700" font-size="15" fill="#0F172A">16/12/2027</text>
-        <text x="60" y="105" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937">EC 141</text>
-        <text x="60" y="124" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937">promulgada</text>
-        <text x="250" y="105" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937">STF, decreto</text>
-        <text x="250" y="124" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937">e portaria</text>
-        <text x="440" y="105" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1F2937">42 horas</text>
-        <text x="440" y="124" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937">2 repousos</text>
-        <text x="660" y="105" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40 horas</text>
-        <text x="660" y="124" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#1F2937">limite final</text>
-        <text x="40" y="170" font-family="system-ui, sans-serif" font-size="13" fill="#5B6472">Até 15/12/2026, continua valendo o limite de 44 horas.</text>
-      </svg>
-      <figcaption>Etapas da EC 141/2026 (art. 6º) e da regulamentação.</figcaption>
-    </figure>
+    <ol class="tl" aria-label="Linha do tempo da redução da jornada">
+      <li><b>16/10/2026</b><span>EC 141 promulgada e publicada</span></li>
+      <li><b>Novembro de 2026</b><span>Liminar do STF (12/11), Decreto 13.173 (19/11) e Portaria MTE 2.041 (23/11)</span></li>
+      <li class="hl"><b>16/12/2026</b><span>Jornada normal de até 42 horas semanais e 2 repousos remunerados</span></li>
+      <li><b>16/12/2027</b><span>Jornada normal de até 40 horas semanais</span></li>
+    </ol>
+    <p class="small-note">Até 15/12/2026, continua valendo o limite de 44 horas (EC 141/2026, art. 6º).</p>
 
     <p>Os outros pontos da emenda que mais pesam para quem constrói:</p>
     <ul>
@@ -248,15 +239,15 @@
     <p class="note">Até 8 de dezembro de 2026, não localizei termo aditivo do Sinduscon-CE sobre a nova jornada, nem no site do sindicato nem nas listas de instrumentos registrados. Em São Paulo, o SindusCon-SP e o Sintracon-SP assinaram aditivo em 4 de dezembro, com 42 horas semanais e 210 horas por mês. No Rio, o termo aditivo estava em negociação. Se sair um aditivo no Ceará, ele prevalece sobre o que está aqui.</p>
 
     <h2>A conta na obra</h2>
-    <p>Com o salário mantido e o divisor caindo de 220 para 210, cada hora fica 4,76% mais cara. Para os pisos da convenção de Fortaleza, em reais:</p>
+    <p>Com o salário mantido e o divisor caindo de 220 para 210, cada hora fica 4,76% mais cara. Para os pisos da convenção de Fortaleza, em reais, antes e depois de 16/12:</p>
     <div class="tbl">
       <table>
-        <thead><tr><th>Categoria</th><th class="n">Hora normal até 15/12</th><th class="n">Hora normal a partir de 16/12</th><th class="n">Hora extra (60%) até 15/12</th><th class="n">Hora extra (60%) a partir de 16/12</th></tr></thead>
+        <thead><tr><th>Categoria</th><th class="n">Hora normal</th><th class="n">Hora extra (60%)</th></tr></thead>
         <tbody>
-          <tr><td>Servente</td><td class="n">7,47</td><td class="n">7,83</td><td class="n">11,96</td><td class="n">12,53</td></tr>
-          <tr><td>Meio-profissional</td><td class="n">8,15</td><td class="n">8,54</td><td class="n">13,05</td><td class="n">13,67</td></tr>
-          <tr><td>Profissional</td><td class="n">10,83</td><td class="n">11,34</td><td class="n">17,32</td><td class="n">18,15</td></tr>
-          <tr><td>Mestre de obras</td><td class="n">18,68</td><td class="n">19,57</td><td class="n">29,88</td><td class="n">31,31</td></tr>
+          <tr><td>Servente</td><td class="n">7,47 → 7,83</td><td class="n">11,96 → 12,53</td></tr>
+          <tr><td>Meio-profissional</td><td class="n">8,15 → 8,54</td><td class="n">13,05 → 13,67</td></tr>
+          <tr><td>Profissional</td><td class="n">10,83 → 11,34</td><td class="n">17,32 → 18,15</td></tr>
+          <tr><td>Mestre de obras</td><td class="n">18,68 → 19,57</td><td class="n">29,88 → 31,31</td></tr>
         </tbody>
       </table>
     </div>
