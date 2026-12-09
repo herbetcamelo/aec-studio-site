@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RET de 2,08% ou regime regular na incorporação — Blog AEC Studio</title>
+  <meta name="description" content="A incorporação com patrimônio de afetação pode pagar IBS e CBS a 2,08% da receita até 2029. Veja as regras, a conta do imposto das compras e um exemplo comparando o RET com o regime regular." />
+  <link rel="canonical" href="https://aecstudio.xyz/blog/incorporacao-ret-ou-regime-regular/" />
+  <meta name="theme-color" content="#0F172A" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Incorporação na reforma tributária: RET de 2,08% ou regime regular?" />
+  <meta property="og:description" content="Regras do art. 485 da LC 214/2025, a conta do imposto das compras e um exemplo com números." />
+  <meta property="og:url" content="https://aecstudio.xyz/blog/incorporacao-ret-ou-regime-regular/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Incorporação na reforma tributária: RET de 2,08% ou regime regular?",
+    "datePublished": "2026-12-15",
+    "dateModified": "2026-12-15",
+    "inLanguage": "pt-BR",
+    "author": { "@type": "Person", "name": "Herbet Hermorgenes Batista dos Santos", "jobTitle": "Engenheiro civil", "image": "https://aecstudio.xyz/img/herbet-batista.jpg" },
+    "publisher": { "@type": "Organization", "name": "AEC Studio", "url": "https://aecstudio.xyz/" },
+    "mainEntityOfPage": "https://aecstudio.xyz/blog/incorporacao-ret-ou-regime-regular/"
+  }
+  </script>
+
+  <script>
+    window.AEC_ADS = { id: 'AW-11205778941', label: 'lu9FCLPuqJgdEP27qt8p' };
+    (function () {
+      var gs = document.createElement('script');
+      gs.async = true;
+      gs.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.AEC_ADS.id;
+      document.head.appendChild(gs);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', window.AEC_ADS.id);
+    })();
+    window.aecTrackLead = function (origem) {
+      if (window.gtag) gtag('event', 'conversion', { send_to: window.AEC_ADS.id + '/' + window.AEC_ADS.label, event_label: origem });
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Layout: coluna de leitura de ~68 caracteres, ilustrações na largura da coluna */
+    :root {
+      --navy: #0F172A;
+      --blue: #1E3A8A;
+      --copper: #B45309;
+      --copper-soft: #FEF3E7;
+      --green: #1FAF55;
+      --ink: #1F2937;
+      --muted: #5B6472;
+      --line: #E5E7EB;
+      --bg: #FFFFFF;
+      --bg-alt: #F7F8FA;
+      --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      --display: Montserrat, system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--serif); color: var(--ink); background: var(--bg); font-size: 19px; line-height: 1.7; }
+    a { color: var(--blue); }
+    .top { background: var(--navy); color: #fff; font-family: var(--sans); }
+    .top .in { max-width: 1080px; margin: 0 auto; padding: 0 20px; height: 60px; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; }
+    .brand b { font-family: var(--display); letter-spacing: 0.14em; font-size: 0.9rem; }
+    .brand small { display: block; font-size: 0.6rem; letter-spacing: 0.2em; opacity: 0.6; text-transform: uppercase; }
+    .top nav a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem; margin-left: 18px; }
+
+    article { max-width: 720px; margin: 0 auto; padding: 48px 20px 24px; }
+    .kicker { font-family: var(--sans); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--copper); }
+    h1 { font-family: var(--display); font-weight: 800; font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.15; color: var(--navy); margin: 12px 0 18px; text-wrap: balance; }
+    .meta { font-family: var(--sans); font-size: 0.88rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 16px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+    .answer { font-size: 1.18rem; margin: 26px 0; color: var(--navy); }
+    h2 { font-family: var(--display); font-weight: 800; font-size: 1.5rem; line-height: 1.25; color: var(--navy); margin: 44px 0 14px; text-wrap: balance; }
+    h3 { font-family: var(--display); font-weight: 700; font-size: 1.1rem; color: var(--navy); margin: 26px 0 8px; }
+    p { margin: 0 0 16px; }
+    ul, ol { margin: 0 0 18px 1.2em; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--navy); }
+
+    .box30 { background: var(--bg-alt); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; margin: 26px 0; font-family: var(--sans); font-size: 1rem; line-height: 1.6; }
+    .box30 b.t { display: block; font-family: var(--display); color: var(--navy); margin-bottom: 8px; }
+    .box30 ul { margin-bottom: 0; }
+
+    figure { margin: 28px 0; }
+    figure svg { width: 100%; height: auto; display: block; }
+    figcaption { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+
+    .tbl { overflow-x: auto; margin: 20px 0; }
+    table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: var(--bg-alt); color: var(--navy); }
+    td.n, th.n { text-align: right; white-space: nowrap; }
+    tr.tot td { font-weight: 700; color: var(--navy); }
+
+    .note { font-family: var(--sans); font-size: 0.9rem; background: var(--copper-soft); border-left: 4px solid var(--copper); padding: 12px 14px; border-radius: 8px; color: #78350F; margin: 18px 0; }
+
+    .check { list-style: none; margin-left: 0; }
+    .check li { padding-left: 30px; position: relative; }
+    .check li::before { content: ""; position: absolute; left: 0; top: 0.42em; width: 16px; height: 16px; border: 2px solid var(--copper); border-radius: 4px; }
+
+    .guide { margin: 40px 0; border: 2px solid var(--navy); border-radius: 18px; padding: 26px 24px; font-family: var(--sans); }
+    .guide .k { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--copper); }
+    .guide h3 { margin-top: 6px; font-size: 1.3rem; }
+    .guide ol { font-size: 0.98rem; }
+    .guide .price { font-family: var(--display); font-weight: 800; font-size: 1.6rem; color: var(--navy); }
+    .guide .small { font-size: 0.85rem; color: var(--muted); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-family: var(--sans); font-weight: 800; font-size: 1rem; text-decoration: none; padding: 14px 20px; border-radius: 12px; }
+    .btn-navy { background: var(--navy); color: #fff; }
+    .btn-wa { background: var(--green); color: #fff; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn:focus-visible { outline: 3px solid #FBBF24; outline-offset: 2px; }
+
+    .author { display: flex; gap: 16px; align-items: flex-start; border-top: 1px solid var(--line); padding-top: 24px; margin-top: 40px; font-family: var(--sans); font-size: 0.95rem; }
+    .author .av { flex: 0 0 72px; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; background: var(--navy); }
+    .author p { margin: 0; color: var(--muted); }
+    .author b { color: var(--navy); }
+
+    .sources { font-family: var(--sans); font-size: 0.88rem; color: var(--muted); }
+    .sources li { margin-bottom: 4px; }
+    .disc { font-family: var(--sans); font-size: 0.82rem; color: var(--muted); margin-top: 20px; }
+
+    footer { background: #0B1222; color: rgba(255,255,255,0.55); font-family: var(--sans); font-size: 0.88rem; padding: 28px 20px 36px; margin-top: 40px; }
+    footer .in { max-width: 1080px; margin: 0 auto; }
+    footer a { color: rgba(255,255,255,0.75); }
+
+    @media (max-width: 480px) {
+      body { font-size: 18px; }
+      .brand small { display: none; }
+      .top nav a { margin-left: 12px; font-size: 0.85rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="top">
+    <div class="in">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 48 48" width="32" height="32" aria-hidden="true"><polygon points="24,2 44,14 44,34 24,46 4,34 4,14" fill="none" stroke="#fff" stroke-width="2.2" opacity="0.8"/><line x1="24" y1="14" x2="19" y2="28" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="24" y1="14" x2="29" y2="28" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="19" y1="28" x2="29" y2="28" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><line x1="24" y1="18" x2="24" y2="26" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/></svg>
+        <span><b>AEC STUDIO</b><small>Blog</small></span>
+      </a>
+      <nav><a href="/blog/">Blog</a><a href="/laudo-redutor-de-ajuste/">Laudos</a></nav>
+    </div>
+  </header>
+
+  <article>
+    <span class="kicker">Incorporação · Reforma tributária</span>
+    <h1>Incorporação na reforma tributária: RET de 2,08% ou regime regular?</h1>
+    <div class="meta"><span>Por Herbet Batista, engenheiro civil</span><span>15 de dezembro de 2026</span><span>Leitura de 10 minutos</span></div>
+
+    <p class="answer">A incorporação com patrimônio de afetação e opção pelo RET efetivada antes de 1º de janeiro de 2029 pode pagar o IBS e a CBS a 2,08% da receita recebida, no lugar do regime regular. A escolha é feita por incorporação e não volta atrás. Não existe resposta única: nos exemplos deste artigo, o regime regular ganha nas vendas feitas durante a transição, e o RET ganha com alíquotas cheias, sobretudo em unidades comerciais.</p>
+
+    <div class="box30">
+      <b class="t">Em 30 segundos</b>
+      <ul>
+        <li>O RET continua somando 4% da receita: 1,92% de IRPJ e CSLL e 2,08% de IBS e CBS. Na habitação de interesse social, 0,47% mais 0,53%.</li>
+        <li>Quem opta pelos 2,08% não toma crédito nas compras e perde o redutor de ajuste e o redutor social.</li>
+        <li>No regime regular, o imposto das compras volta como crédito, e cada unidade residencial nova tem redutor social de 100 mil reais.</li>
+        <li>A conta muda com o ano da venda: em 2027 e 2028, o IBS é de 0,1%, e o RET já cobra os 2,08% inteiros.</li>
+      </ul>
+    </div>
+
+    <h2>O que é o RET e o que muda</h2>
+    <p>O Regime Especial de Tributação (RET) da Lei 10.931/2004 é opcional para a incorporação submetida ao patrimônio de afetação, a separação contábil e patrimonial de cada empreendimento prevista nos arts. 31-A a 31-E da Lei 4.591/1964. Hoje, a incorporadora no RET paga 4% da receita mensal recebida, num pagamento único que cobre IRPJ, CSLL, PIS e Cofins.</p>
+    <p>A reforma mantém a soma de 4% e separa as partes. A partir de 2027, o pagamento unificado da Lei 10.931 passa a 1,92% e cobre IRPJ e CSLL (LC 214/2025, art. 510). O IBS e a CBS ficam em 2,08%, o mesmo peso que PIS e Cofins tinham dentro do RET (LC 214/2025, art. 485, I). Na habitação de interesse social, os percentuais são 0,47% e 0,53% (art. 485, II).</p>
+
+    <h3>Condições para os 2,08%</h3>
+    <ul>
+      <li><strong>Prazo.</strong> O patrimônio de afetação e a opção pelo RET precisam estar efetivados antes de 1º/01/2029 (art. 485, caput).</li>
+      <li><strong>Escolha por incorporação.</strong> A opção vale para aquele empreendimento e afasta qualquer outra forma de IBS e CBS sobre ele (§ 1º). O regulamento da CBS diz que ela é irretratável (Decreto 12.955/2026, art. 461).</li>
+      <li><strong>Sem crédito.</strong> O IBS e a CBS pagos nas compras do empreendimento não viram crédito (§ 2º). Os créditos de custos indiretos rateados para a incorporação precisam ser estornados (§ 6º).</li>
+      <li><strong>Sem redutores.</strong> Não há redutor de ajuste nem redutor social nas vendas (§ 3º).</li>
+      <li><strong>Efeito no comprador empresa.</strong> Quem compra do regime regular não toma crédito sobre a unidade (§ 4º) e recebe um redutor como se tivesse comprado de quem não é contribuinte (§ 5º).</li>
+      <li><strong>Escrituração segregada</strong> para cada incorporação (Decreto 12.955/2026, art. 461, § 8º).</li>
+    </ul>
+
+    <h2>Como funciona o regime regular na incorporação</h2>
+    <ul>
+      <li><strong>Base de cálculo.</strong> Preço de venda menos o redutor de ajuste, que na incorporação parte do custo do terreno, e menos o redutor social de 100 mil reais por unidade residencial nova, corrigido pelo IPCA (arts. 257 a 259).</li>
+      <li><strong>Alíquota.</strong> As alíquotas são reduzidas em 50% na venda de imóveis (art. 261). Com a estimativa de 27,91% do Comitê Gestor para o fim da transição, a carga fica perto de 14% sobre a base.</li>
+      <li><strong>Créditos.</strong> O IBS e a CBS pagos em materiais e serviços abatem o imposto devido (art. 262, § 2º). O saldo credor pode ser ressarcido na conta do patrimônio de afetação durante a obra (§ 3º).</li>
+      <li><strong>Pagamento.</strong> O imposto é devido a cada parcela recebida (art. 262). Pelo regulamento da CBS, todas as parcelas usam a alíquota vigente na data da venda (Decreto 12.955/2026, art. 380, § 7º, incluído pelo Decreto 13.194/2026).</li>
+      <li><strong>Dedução extra a partir de 2029.</strong> Compras de 2027 a 2032 que tenham ICMS ou ISS, contabilizadas como custo direto, podem ser deduzidas da base do IBS (art. 488). Essa dedução não vale para quem optou pelo RET (§ 5º).</li>
+    </ul>
+
+    <h2>O ponto que mais confunde: o imposto das compras</h2>
+    <p>No regime regular, o IBS e a CBS que vêm na nota do cimento, do aço e do empreiteiro voltam como crédito. No RET, esse mesmo imposto vira custo da obra. Por isso, comparar só "2,08% da receita" com "14% da base" engana. A comparação certa é:</p>
+    <div class="box30">
+      <b class="t">A conta de cada regime</b>
+      <ul>
+        <li><strong>Regime regular:</strong> alíquota efetiva × (receita − redutor de ajuste − redutor social). Os créditos já compensam o imposto pago nas compras.</li>
+        <li><strong>RET:</strong> 2,08% × receita + IBS e CBS pagos nas compras, que não voltam.</li>
+      </ul>
+    </div>
+
+    <h2>Um exemplo com números</h2>
+    <p>Imagine um prédio de 40 apartamentos vendidos a R$ 500.000, com receita de R$ 20 milhões. O terreno custou R$ 2 milhões. A obra custa R$ 9 milhões antes dos tributos sobre consumo: R$ 4,5 milhões em materiais, R$ 1,5 milhão em serviços de empreiteiros e R$ 3 milhões em mão de obra própria, que não gera crédito. O exemplo é hipotético e simplificado.</p>
+    <p>Fiz a conta em dois momentos. "Venda em 2027" usa CBS de 11,2% (a referência de 11,3% calculada pelo TCU, menos 0,1 ponto) e IBS de 0,1%. "Alíquotas cheias" usa a estimativa de 27,91% para depois de 2033. Também troquei os apartamentos por salas comerciais de mesmo preço, que não têm redutor social. Valores em milhares de reais:</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Cenário</th><th class="n">Regime regular</th><th class="n">RET</th><th>Quem paga menos</th></tr></thead>
+        <tbody>
+          <tr><td>Apartamentos, venda em 2027</td><td class="n">791</td><td class="n">1.009</td><td>Regular, por 218</td></tr>
+          <tr><td>Salas comerciais, venda em 2027</td><td class="n">1.017</td><td class="n">1.009</td><td>Praticamente empate</td></tr>
+          <tr><td>Apartamentos, alíquotas cheias</td><td class="n">1.954</td><td class="n">1.881</td><td>RET, por 72</td></tr>
+          <tr><td>Salas comerciais, alíquotas cheias</td><td class="n">2.512</td><td class="n">1.881</td><td>RET, por 631</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Como ler a tabela: na coluna do RET estão os 416 mil reais dos 2,08% mais o IBS e a CBS das compras, que não voltam. Na coluna do regime regular está o imposto sobre a base depois dos redutores, já que os créditos devolvem o imposto das compras. A mão de obra própria pesa igual nos dois regimes e não entra na conta.</p>
+    <p>Três leituras saem daí:</p>
+    <ol>
+      <li><strong>O ano da venda manda.</strong> Na transição, o regime regular cobra pouco e o RET cobra 2,08% cheios. Como a alíquota fica travada na data da venda, um lançamento que vende rápido em 2027 e 2028 tende a ficar melhor no regime regular.</li>
+      <li><strong>O redutor social pesa no residencial.</strong> Nos apartamentos de R$ 500.000, os 100 mil reais por unidade tiram 20% da receita da base. Em unidades mais baratas, o peso é maior; em salas comerciais, ele não existe.</li>
+      <li><strong>Quanto mais compras com crédito, melhor o regular.</strong> Obra com muito material e empreiteiro do regime regular gera mais crédito. Obra com muita mão de obra própria, ou com fornecedores do Simples Nacional, que transferem crédito menor, aproxima os dois regimes.</li>
+    </ol>
+    <p class="note">O exemplo não inclui a dedução do art. 488, que ajuda o regime regular a partir de 2029, nem o IRPJ e a CSLL, que seguem regras próprias. Também supõe que os créditos sejam aproveitados por inteiro. A decisão de cada empreendimento deve ser simulada com o contador, com a curva de vendas real.</p>
+
+    <h2>Como decidir antes de 2029</h2>
+    <ul class="check">
+      <li>Listar as incorporações que serão lançadas até 2028 e as que já estão no RET.</li>
+      <li>Para cada uma, projetar a curva de vendas por ano, porque a alíquota fica travada na data da venda.</li>
+      <li>Separar unidades residenciais novas, que têm redutor social, das comerciais.</li>
+      <li>Estimar quanto da obra é material e serviço com crédito, e quanto é mão de obra própria.</li>
+      <li>Conferir o redutor do terreno: custo corrigido, valor de referência ou laudo em 31/12/2026, ou valor de compra a partir de 2027.</li>
+      <li>Simular os dois regimes com o contador antes de pedir a opção, que não volta atrás.</li>
+    </ul>
+
+    <h2>O que ainda está em aberto</h2>
+    <ul>
+      <li>A alíquota de referência da CBS para 2027, que o Senado fixa por resolução até dezembro de 2026; sem resolução no prazo, vale o cálculo do TCU.</li>
+      <li>As alíquotas do IBS a partir de 2029 e a alíquota final, que depende da arrecadação na transição.</li>
+      <li>O regulamento da dedução do art. 488.</li>
+    </ul>
+
+    <p>Este é o primeiro de dois artigos. No próximo, mostro como fica a conta de um empreendimento com o IBS e a CBS já em vigor: preço, fluxo de caixa e créditos.</p>
+    <p>Se você vai lançar uma incorporação até 2028 e quer simular os dois regimes com números do seu projeto, fale comigo.</p>
+    <div class="btns">
+      <a class="btn btn-wa" data-lead="blog_ret" href="https://wa.me/5585991274802?text=Ol%C3%A1%2C%20li%20o%20artigo%20sobre%20RET%20e%20regime%20regular%20e%20quero%20simular%20meu%20empreendimento." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+
+    <div class="author">
+      <img class="av" src="/img/herbet-batista.jpg" width="72" height="72" alt="Foto de Herbet Batista" loading="lazy" decoding="async" />
+      <p><b>Herbet Batista</b> é engenheiro civil pela Universidade Federal do Ceará (CREA-CE 381.079) e especialista em Projetos Urbanos para Loteamentos e Condomínios Urbanísticos (pós-graduação lato sensu, Faculdade Unyleya, 2026). Tem certificações em valuation e métricas de valor (USP/ESALQ) e em viabilidade de empreendimentos e incorporações (FGV). Atua em incorporação e loteamentos e faz avaliações de imóveis no Ceará.</p>
+    </div>
+
+    <h2 style="font-size:1.1rem">Fontes</h2>
+    <ul class="sources">
+      <li><a href="https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html" target="_blank" rel="noopener">Lei Complementar 214/2025</a> (texto compilado, com a LC 227/2026), arts. 257 a 259, 261, 262, 485, 488, 510 e 544</li>
+      <li><a href="https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12955-29-abril-2026-799019-normaatualizada-pe.html" target="_blank" rel="noopener">Decreto 12.955/2026</a> (texto compilado, com o Decreto 13.194/2026), arts. 380 e 461</li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.931.htm" target="_blank" rel="noopener">Lei 10.931/2004</a> (patrimônio de afetação e RET)</li>
+      <li><a href="https://www12.senado.leg.br/noticias/materias/2026/10/28/reforma-tributaria-tcu-calcula-aliquota-da-cbs-em-11-3-para-2027" target="_blank" rel="noopener">Agência Senado: TCU calcula alíquota da CBS em 11,3% para 2027</a></li>
+      <li><a href="https://www.contabeis.com.br/noticias/78568/cgibs-estima-aliquota-de-referencia-de-27-91-para-ibs-e-cbs/" target="_blank" rel="noopener">Contábeis: CGIBS estima alíquota de referência de 27,91%</a></li>
+    </ul>
+    <p class="disc">Conteúdo informativo, com base nas normas publicadas até 08/12/2026. Não substitui parecer tributário: a opção pelo RET ou pelo regime regular é da empresa, com o seu contador.</p>
+  </article>
+
+  <footer>
+    <div class="in">
+      <p><b style="color:#fff">AEC Studio</b> — Engenharia e Avaliações Imobiliárias. WhatsApp <a data-lead="rodape_whatsapp" href="https://wa.me/5585991274802" target="_blank" rel="noopener">(85) 99127-4802</a> · <a href="/">Site principal</a> · <a href="/blog/">Blog</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href*="wa.me"]').forEach(function (a) {
+      a.addEventListener('click', function () { window.aecTrackLead(a.getAttribute('data-lead') || 'whatsapp'); });
+    });
+  </script>
+</body>
+</html>
