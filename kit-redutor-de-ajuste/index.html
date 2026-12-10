@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kit Redutor de Ajuste na Prática — Guia, Modelo de Laudo e Planilha | AEC Studio</title>
+  <meta name="description" content="Guia técnico em PDF, modelo de laudo pela NBR 14653 e planilha de triagem para decidir, imóvel por imóvel, se vale comprovar o valor de mercado em 31/12/2026 para o redutor de ajuste do IBS e da CBS." />
+  <link rel="canonical" href="https://aecstudio.xyz/kit-redutor-de-ajuste/" />
+  <meta name="theme-color" content="#0F172A" />
+  <meta property="og:type" content="product" />
+  <meta property="og:title" content="Kit Redutor de Ajuste na Prática" />
+  <meta property="og:description" content="Guia, modelo de laudo e planilha para o redutor de ajuste do IBS e da CBS em 31/12/2026." />
+  <meta property="og:url" content="https://aecstudio.xyz/kit-redutor-de-ajuste/" />
+  
+
+  <script>
+    window.AEC_ADS = { id: 'AW-11205778941', label: 'lu9FCLPuqJgdEP27qt8p' };
+    (function () {
+      var gs = document.createElement('script');
+      gs.async = true;
+      gs.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.AEC_ADS.id;
+      document.head.appendChild(gs);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', window.AEC_ADS.id);
+    })();
+    window.aecTrackLead = function (origem) {
+      if (window.gtag) gtag('event', 'conversion', { send_to: window.AEC_ADS.id + '/' + window.AEC_ADS.label, event_label: origem });
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Layout: coluna de leitura de ~68 caracteres, ilustrações na largura da coluna */
+    :root {
+      --navy: #0F172A;
+      --blue: #1E3A8A;
+      --copper: #B45309;
+      --copper-soft: #FEF3E7;
+      --green: #1FAF55;
+      --ink: #1F2937;
+      --muted: #5B6472;
+      --line: #E5E7EB;
+      --bg: #FFFFFF;
+      --bg-alt: #F7F8FA;
+      --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      --display: Montserrat, system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--serif); color: var(--ink); background: var(--bg); font-size: 19px; line-height: 1.7; }
+    a { color: var(--blue); }
+    .top { background: var(--navy); color: #fff; font-family: var(--sans); }
+    .top .in { max-width: 1080px; margin: 0 auto; padding: 0 20px; height: 60px; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; }
+    .brand b { font-family: var(--display); letter-spacing: 0.14em; font-size: 0.9rem; }
+    .brand small { display: block; font-size: 0.6rem; letter-spacing: 0.2em; opacity: 0.6; text-transform: uppercase; }
+    .top nav a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem; margin-left: 18px; }
+
+    article { max-width: 720px; margin: 0 auto; padding: 48px 20px 24px; }
+    .kicker { font-family: var(--sans); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--copper); }
+    h1 { font-family: var(--display); font-weight: 800; font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.15; color: var(--navy); margin: 12px 0 18px; text-wrap: balance; }
+    .meta { font-family: var(--sans); font-size: 0.88rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 16px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+    .answer { font-size: 1.18rem; margin: 26px 0; color: var(--navy); }
+    h2 { font-family: var(--display); font-weight: 800; font-size: 1.5rem; line-height: 1.25; color: var(--navy); margin: 44px 0 14px; text-wrap: balance; }
+    h3 { font-family: var(--display); font-weight: 700; font-size: 1.1rem; color: var(--navy); margin: 26px 0 8px; }
+    p { margin: 0 0 16px; }
+    ul, ol { margin: 0 0 18px 1.2em; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--navy); }
+
+    .box30 { background: var(--bg-alt); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; margin: 26px 0; font-family: var(--sans); font-size: 1rem; line-height: 1.6; }
+    .box30 b.t { display: block; font-family: var(--display); color: var(--navy); margin-bottom: 8px; }
+    .box30 ul { margin-bottom: 0; }
+
+    figure { margin: 28px 0; }
+    figure svg { width: 100%; height: auto; display: block; }
+    figcaption { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+
+    .tbl { overflow-x: auto; margin: 20px 0; }
+    table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: var(--bg-alt); color: var(--navy); }
+    td.n, th.n { text-align: right; white-space: nowrap; }
+    tr.tot td { font-weight: 700; color: var(--navy); }
+
+    .note { font-family: var(--sans); font-size: 0.9rem; background: var(--copper-soft); border-left: 4px solid var(--copper); padding: 12px 14px; border-radius: 8px; color: #78350F; margin: 18px 0; }
+
+    .check { list-style: none; margin-left: 0; }
+    .check li { padding-left: 30px; position: relative; }
+    .check li::before { content: ""; position: absolute; left: 0; top: 0.42em; width: 16px; height: 16px; border: 2px solid var(--copper); border-radius: 4px; }
+
+    .guide { margin: 40px 0; border: 2px solid var(--navy); border-radius: 18px; padding: 26px 24px; font-family: var(--sans); }
+    .guide .k { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--copper); }
+    .guide h3 { margin-top: 6px; font-size: 1.3rem; }
+    .guide ol { font-size: 0.98rem; }
+    .guide .price { font-family: var(--display); font-weight: 800; font-size: 1.6rem; color: var(--navy); }
+    .guide .small { font-size: 0.85rem; color: var(--muted); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-family: var(--sans); font-weight: 800; font-size: 1rem; text-decoration: none; padding: 14px 20px; border-radius: 12px; }
+    .btn-navy { background: var(--navy); color: #fff; }
+    .btn-wa { background: var(--green); color: #fff; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn:focus-visible { outline: 3px solid #FBBF24; outline-offset: 2px; }
+
+    .author { display: flex; gap: 16px; align-items: flex-start; border-top: 1px solid var(--line); padding-top: 24px; margin-top: 40px; font-family: var(--sans); font-size: 0.95rem; }
+    .author .av { flex: 0 0 72px; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; background: var(--navy); }
+    .author p { margin: 0; color: var(--muted); }
+    .author b { color: var(--navy); }
+
+    .sources { font-family: var(--sans); font-size: 0.88rem; color: var(--muted); }
+    .sources li { margin-bottom: 4px; }
+    .disc { font-family: var(--sans); font-size: 0.82rem; color: var(--muted); margin-top: 20px; }
+
+    footer { background: #0B1222; color: rgba(255,255,255,0.55); font-family: var(--sans); font-size: 0.88rem; padding: 28px 20px 36px; margin-top: 40px; }
+    footer .in { max-width: 1080px; margin: 0 auto; }
+    footer a { color: rgba(255,255,255,0.75); }
+
+    @media (max-width: 480px) {
+      body { font-size: 18px; }
+      .brand small { display: none; }
+      .top nav a { margin-left: 12px; font-size: 0.85rem; }
+    }
+  </style>
+<style>
+.hero{background:var(--navy);color:#fff;padding:56px 20px 48px;font-family:var(--sans)}
+.hero .in{max-width:720px;margin:0 auto}
+.hero .kicker{color:#FBBF24}
+.hero h1{color:#fff}
+.hero p{font-family:var(--serif);font-size:1.15rem;color:rgba(255,255,255,.88)}
+.buy{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:22px}
+.buy .price{font-family:var(--display);font-weight:800;font-size:2rem;color:#fff}
+.buy .small{font-size:.85rem;color:rgba(255,255,255,.75)}
+.btn-gold{background:#FBBF24;color:#0F172A}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:22px 0;font-family:var(--sans);font-size:.98rem}
+.grid3 div{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--bg-alt)}
+.grid3 b{display:block;font-family:var(--display);color:var(--navy);margin-bottom:6px}
+</style>
+</head>
+<body>
+<header class="top">
+    <div class="in">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 48 48" width="32" height="32" aria-hidden="true"><polygon points="24,2 44,14 44,34 24,46 4,34 4,14" fill="none" stroke="#fff" stroke-width="2.2" opacity="0.8"/><line x1="24" y1="14" x2="19" y2="28" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="24" y1="14" x2="29" y2="28" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="19" y1="28" x2="29" y2="28" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><line x1="24" y1="18" x2="24" y2="26" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/></svg>
+        <span><b>AEC STUDIO</b><small>Blog</small></span>
+      </a>
+      <nav><a href="/blog/">Blog</a><a href="/laudo-redutor-de-ajuste/">Laudos</a></nav>
+    </div>
+  </header>
+<section class="hero"><div class="in">
+<span class="kicker">Reforma tributária · Imóveis</span>
+<h1>Redutor de Ajuste na Prática</h1>
+<p>Guia técnico, modelo de laudo e planilha para decidir, imóvel por imóvel, se vale comprovar o valor de mercado em 31/12/2026 e pagar menos IBS e CBS na venda.</p>
+<div class="buy"><span class="price">R$ 97</span><span class="small">preço de lançamento até 31/12/2026<br>acesso para download por 90 dias · sem atualizações</span><a class="btn btn-gold" href="https://pay.kiwify.com.br/oIjUXCH" target="_blank" rel="noopener">Comprar o kit</a></div>
+</div></section>
+<article>
+<p class="answer">A partir de 2027, a venda de imóveis por empresas do regime regular paga IBS e CBS sobre o preço menos o redutor de ajuste. O valor inicial desse redutor é fixado em 31/12/2026, e a regra geral é o custo de compra corrigido pelo IPCA. Para terrenos e glebas que valorizaram acima da inflação, comprovar o valor de mercado nessa data pode tirar da base do imposto centenas de milhares de reais por imóvel.</p>
+<h2>O que vem no kit</h2>
+<div class="grid3">
+<div><b>Guia técnico (PDF, 26 páginas)</b>O regime de imóveis da LC 214/2025 e dos regulamentos da CBS e do IBS, os três caminhos do valor inicial, obra, loteamento, parceria e regime de 3,65%, o laudo pela NBR 14653, impugnação do valor de referência e três casos calculados.</div>
+<div><b>Modelo de laudo (Word)</b>Estrutura completa de laudo de avaliação pela NBR 14653 com data-base 31/12/2026, incluindo rateio por lote. Para preenchimento e assinatura por profissional legalmente habilitado; não é documento oficial nem laudo pronto.</div>
+<div><b>Planilha de triagem (Excel)</b>Série do IPCA, custo corrigido, diferença para o mercado, imposto evitado em ordem de grandeza e recomendação para cada imóvel. Vem com 10 exemplos de preenchimento.</div>
+</div>
+<h2>Para quem é</h2>
+<ul>
+<li>Diretores e gerentes financeiros de loteadoras, incorporadoras e holdings patrimoniais com terrenos, lotes ou glebas.</li>
+<li>Contadores que vão orientar a escolha do valor inicial do redutor.</li>
+<li>Engenheiros e arquitetos avaliadores que vão elaborar os laudos.</li>
+</ul>
+<p><strong>Não é para</strong> quem procura parecer tributário pronto ou um laudo já feito, nem para pessoa física fora do regime regular do IBS e da CBS.</p>
+<h2>Um exemplo do guia</h2>
+<p>Uma gleba comprada em 2012 por R$ 1,5 milhão, mais R$ 30 mil de ITBI, tem custo corrigido pelo IPCA de cerca de R$ 3,39 milhões. Se o mercado em 2026 é de R$ 6 milhões, a diferença de R$ 2,6 milhões é valorização anterior a 2027. Com a carga de referência do fim da transição, o imposto evitado fica na ordem de R$ 365 mil. O guia também mostra o caso em que o laudo não compensa, e a planilha faz essa conta para todos os seus imóveis.</p>
+<p class="note">Os casos são hipotéticos e ilustrativos. A carga usada é uma estimativa do fim da transição, sem créditos. A escolha do valor inicial do redutor é da empresa, com o seu contador.</p>
+<h2>Perguntas frequentes</h2>
+<p><strong>O laudo é obrigatório?</strong> Não. A regra geral é o custo corrigido. O laudo é a prova do valor de mercado quando ele interessa, e a planilha mostra quando compensa.</p>
+<p><strong>Ainda dá tempo?</strong> A data-base é 31/12/2026. O laudo pode ser concluído depois, com essa data-base, mas o ideal é vistoriar o imóvel ainda em dezembro.</p>
+<p><strong>Minha empresa é do Lucro Presumido. Serve?</strong> Sim, se ela apura IBS e CBS no regime regular. O regime do imposto de renda não muda isso.</p>
+<p><strong>O kit é atualizado?</strong> Não. Ele reflete a legislação e a regulamentação conhecidas em 10/12/2026.</p>
+<p><strong>Como recebo?</strong> Depois da compra aprovada, você recebe por e-mail o acesso à área de membros da Kiwify, com os três arquivos para baixar.</p>
+<div class="btns"><a class="btn btn-navy" href="https://pay.kiwify.com.br/oIjUXCH" target="_blank" rel="noopener">Comprar o kit por R$ 97</a></div>
+<div class="author">
+      <img class="av" src="/img/herbet-batista.jpg" width="72" height="72" alt="Foto de Herbet Batista" loading="lazy" decoding="async" />
+      <p><b>Herbet Batista</b> é engenheiro civil pela Universidade Federal do Ceará (CREA-CE 381.079) e especialista em Projetos Urbanos para Loteamentos e Condomínios Urbanísticos (pós-graduação lato sensu, Faculdade Unyleya, 2026). Tem certificações em valuation e métricas de valor (USP/ESALQ) e em viabilidade de empreendimentos e incorporações (FGV). Atua em incorporação e loteamentos e faz avaliações de imóveis no Ceará.</p>
+    </div>
+<p class="disc">Conteúdo técnico e informativo. Não substitui parecer tributário, contábil ou jurídico, nem laudo de avaliação. Pagamento processado pela Kiwify.</p>
+</article>
+<footer>
+    <div class="in">
+      <p><b style="color:#fff">AEC Studio</b> — Engenharia e Avaliações Imobiliárias. WhatsApp <a data-lead="rodape_whatsapp" href="https://wa.me/5585991274802" target="_blank" rel="noopener">(85) 99127-4802</a> · <a href="/">Site principal</a> · <a href="/blog/">Blog</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href*="wa.me"]').forEach(function (a) {
+      a.addEventListener('click', function () { window.aecTrackLead(a.getAttribute('data-lead') || 'whatsapp'); });
+    });
+  </script>
+</body>
+</html>
