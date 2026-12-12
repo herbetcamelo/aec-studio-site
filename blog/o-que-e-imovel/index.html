@@ -141,6 +141,26 @@
     .legal b.t { display: block; font-family: var(--display); color: var(--navy); margin-bottom: 6px; }
     .legal ul { margin-bottom: 0; }
     .hist { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 18px; }
+    .quiz { margin: 40px 0; border: 2px solid var(--navy); border-radius: 18px; padding: 24px 22px; font-family: var(--sans); }
+    .quiz .k { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--copper); }
+    .quiz h2 { margin: 6px 0 4px; font-size: 1.35rem; }
+    .quiz .sub { color: var(--muted); font-size: 0.92rem; margin-bottom: 14px; }
+    .quiz .bar { height: 6px; background: var(--line); border-radius: 3px; margin-bottom: 18px; overflow: hidden; }
+    .quiz .bar i { display: block; height: 100%; background: var(--copper); width: 0; transition: width .25s; }
+    .quiz .qn { font-size: 0.8rem; color: var(--muted); font-weight: 700; }
+    .quiz .qt { font-family: var(--display); font-weight: 700; color: var(--navy); font-size: 1.08rem; line-height: 1.35; margin: 4px 0 14px; }
+    .quiz .opts { display: grid; gap: 8px; }
+    .quiz .opt { text-align: left; font: inherit; font-size: 0.98rem; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); cursor: pointer; }
+    .quiz .opt:hover:not(:disabled) { border-color: var(--blue); }
+    .quiz .opt:focus-visible { outline: 3px solid #FBBF24; outline-offset: 2px; }
+    .quiz .opt:disabled { cursor: default; }
+    .quiz .opt.ok { border-color: #15803D; background: #F0FDF4; color: #14532D; font-weight: 700; }
+    .quiz .opt.no { border-color: #B91C1C; background: #FEF2F2; color: #7F1D1D; }
+    .quiz .fb { margin-top: 12px; font-size: 0.95rem; line-height: 1.55; padding: 12px 14px; border-radius: 10px; background: var(--bg-alt); }
+    .quiz .fb b { color: var(--navy); }
+    .quiz .nav { display: flex; justify-content: flex-end; margin-top: 14px; }
+    .quiz .btn[disabled] { opacity: .4; cursor: default; }
+    .quiz .score { font-family: var(--display); font-weight: 800; font-size: 2rem; color: var(--navy); }
     .hist b { color: var(--navy); margin-right: 6px; }
   </style>
 </head>
@@ -291,6 +311,54 @@
       <li>Caio Mário da Silva Pereira, <em>Condomínio e Incorporações</em>, atualizado por Melhim Chalhub: a obra clássica sobre o tema.</li>
       <li>Melhim Namem Chalhub, <em>Incorporação Imobiliária</em>.</li>
     </ul>
+
+    <section class="quiz" id="quiz" aria-label="Quiz de revisão">
+      <span class="k">Teste o que você aprendeu</span>
+      <h2>Quiz: 10 perguntas</h2>
+      <p class="sub">Escolha uma resposta para ver a explicação e o artigo da lei. Nada é gravado.</p>
+      <div class="bar" aria-hidden="true"><i></i></div>
+      <div class="qbody" aria-live="polite"></div>
+      <noscript><p>Ative o JavaScript para fazer o quiz.</p></noscript>
+    </section>
+    <script>
+    (function () {
+      var Q = [{"q": "Para o Código Civil, o que é bem imóvel?", "o": ["Só o solo, sem o que está construído nele", "O solo e tudo o que se incorpora a ele, natural ou artificialmente", "Todo bem de valor acima de 30 salários mínimos", "Qualquer bem registrado em cartório"], "a": 1, "e": "É a definição do art. 79 do Código Civil. O critério é a incorporação ao solo, não o valor."}, {"q": "Blocos cerâmicos na obra, ainda não assentados, são bens…", "o": ["Imóveis, porque estão no terreno", "Móveis, até serem empregados na construção", "Imóveis, se já foram pagos", "Móveis só se forem devolvidos ao fornecedor"], "a": 1, "e": "Art. 84: os materiais destinados a uma construção conservam a qualidade de móveis enquanto não forem empregados."}, {"q": "A herança ainda não partilhada, composta só de dinheiro, é tratada pela lei como…", "o": ["Bem móvel, porque é dinheiro", "Bem imóvel, por força de lei", "Bem fungível, sem classificação", "Bem imóvel só se houver casa no espólio"], "a": 1, "e": "Art. 80, II: o direito à sucessão aberta é imóvel para efeitos legais. Por isso, a cessão de direitos hereditários exige escritura pública (art. 1.793)."}, {"q": "Entre vivos, em que momento a propriedade do imóvel passa ao comprador?", "o": ["Na assinatura do contrato de compra e venda", "No pagamento do ITBI", "No registro do título na matrícula", "Na entrega das chaves"], "a": 2, "e": "Arts. 1.227 e 1.245: a propriedade se transfere com o registro do título no Registro de Imóveis."}, {"q": "A escritura foi assinada, mas ainda não foi registrada. Quem a lei considera dono?", "o": ["O comprador", "O vendedor", "Os dois, em condomínio", "O tabelião, até o registro"], "a": 1, "e": "Art. 1.245, §1º: enquanto não se registrar o título, o alienante continua a ser havido como dono."}, {"q": "A partir de qual valor a escritura pública é essencial para a venda de um imóvel, salvo exceção legal?", "o": ["10 salários mínimos", "30 vezes o maior salário mínimo do país", "R$ 100 mil", "Qualquer valor"], "a": 1, "e": "Art. 108 do Código Civil. Uma exceção comum é o contrato de financiamento imobiliário, que tem efeito de escritura (Lei 9.514/1997, art. 38)."}, {"q": "Uma promessa de compra e venda sem cláusula de arrependimento, registrada na matrícula, dá ao comprador…", "o": ["Apenas um direito pessoal contra o vendedor", "Um direito real à aquisição do imóvel", "A propriedade imediata do imóvel", "Isenção de ITBI"], "a": 1, "e": "Art. 1.417: o promitente comprador adquire direito real à aquisição do imóvel, que vale contra todos."}, {"q": "Um herdeiro quer vender um imóvel que ainda está no nome do pai falecido. O que falta?", "o": ["Nada, a herança passa logo aos herdeiros", "Só pagar o ITBI", "Fazer o inventário e registrar a partilha", "Uma procuração dos outros herdeiros"], "a": 2, "e": "A herança passa aos herdeiros com a morte (art. 1.784), mas a matrícula não pode ter saltos: quem vende precisa constar como dono. É o princípio da continuidade da Lei 6.015/1973."}, {"q": "Segundo o STF (Tema 1.124), quando o ITBI é devido?", "o": ["Na assinatura da promessa de compra e venda", "Na lavratura da escritura", "Com o registro da transferência no cartório", "No pagamento da primeira parcela"], "a": 2, "e": "O STF fixou que o fato gerador é o registro. A LC 227/2026 tentou permitir a antecipação opcional, mas o trecho foi vetado e o veto ainda não foi votado."}, {"q": "Uma gleba rural fora de zona urbana ou de expansão urbana pode ser loteada para fins urbanos?", "o": ["Sim, basta o dono querer", "Sim, se tiver mais de 2 hectares", "Não, a lei municipal precisa incluí-la numa dessas zonas", "Sim, desde que se pague o ITR"], "a": 2, "e": "Lei 6.766/1979, art. 3º: só se admite parcelamento para fins urbanos em zona urbana, de expansão urbana ou de urbanização específica, definida pelo plano diretor ou por lei municipal."}];
+      var root = document.getElementById('quiz'), body = root.querySelector('.qbody'), bar = root.querySelector('.bar i');
+      var i = 0, hits = 0;
+      function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+      function show() {
+        bar.style.width = (i / Q.length * 100) + '%';
+        if (i === Q.length) {
+          var msg = hits >= 9 ? 'Excelente. Você domina o assunto.' : hits >= 7 ? 'Muito bom. Releia os pontos que errou.' : 'Vale reler o artigo e tentar de novo.';
+          body.innerHTML = '<p class="qn">Resultado</p><p class="score">' + hits + ' de ' + Q.length + '</p><p>' + msg + '</p><div class="nav" style="justify-content:flex-start"><button type="button" class="btn btn-navy" id="qre">Refazer o quiz</button></div>';
+          document.getElementById('qre').onclick = function () { i = 0; hits = 0; show(); root.scrollIntoView({ behavior: 'smooth' }); };
+          return;
+        }
+        var q0 = Q[i], ord = q0.o.map(function (_, k) { return k; });
+        for (var j = ord.length - 1; j > 0; j--) { var r = Math.floor(Math.random() * (j + 1)), t = ord[j]; ord[j] = ord[r]; ord[r] = t; }
+        var q = { q: q0.q, e: q0.e, o: ord.map(function (k) { return q0.o[k]; }), a: ord.indexOf(q0.a) };
+        var h = '<p class="qn">Pergunta ' + (i + 1) + ' de ' + Q.length + '</p><p class="qt">' + esc(q.q) + '</p><div class="opts">';
+        q.o.forEach(function (t, k) { h += '<button type="button" class="opt" data-k="' + k + '">' + esc(t) + '</button>'; });
+        h += '</div><div class="fb" hidden></div><div class="nav"><button type="button" class="btn btn-navy" id="qnx" disabled>' + (i + 1 === Q.length ? 'Ver resultado' : 'Próxima') + '</button></div>';
+        body.innerHTML = h;
+        var opts = body.querySelectorAll('.opt'), fb = body.querySelector('.fb'), nx = document.getElementById('qnx');
+        opts.forEach(function (b) {
+          b.onclick = function () {
+            var k = +b.getAttribute('data-k'), ok = k === q.a;
+            if (ok) hits++;
+            opts.forEach(function (x) { x.disabled = true; });
+            opts[q.a].classList.add('ok');
+            if (!ok) b.classList.add('no');
+            fb.innerHTML = '<b>' + (ok ? 'Certo.' : 'Não é essa.') + '</b> ' + esc(q.e);
+            fb.hidden = false; nx.disabled = false; nx.focus();
+          };
+        });
+        nx.onclick = function () { i++; show(); };
+      }
+      show();
+    })();
+    </script>
+
 
     <p>Se você está comprando um terreno para incorporar ou lotear e quer conversar sobre o projeto, fale comigo.</p>
     <div class="btns">

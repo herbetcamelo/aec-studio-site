@@ -141,6 +141,26 @@
     .legal b.t { display: block; font-family: var(--display); color: var(--navy); margin-bottom: 6px; }
     .legal ul { margin-bottom: 0; }
     .hist { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 18px; }
+    .quiz { margin: 40px 0; border: 2px solid var(--navy); border-radius: 18px; padding: 24px 22px; font-family: var(--sans); }
+    .quiz .k { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--copper); }
+    .quiz h2 { margin: 6px 0 4px; font-size: 1.35rem; }
+    .quiz .sub { color: var(--muted); font-size: 0.92rem; margin-bottom: 14px; }
+    .quiz .bar { height: 6px; background: var(--line); border-radius: 3px; margin-bottom: 18px; overflow: hidden; }
+    .quiz .bar i { display: block; height: 100%; background: var(--copper); width: 0; transition: width .25s; }
+    .quiz .qn { font-size: 0.8rem; color: var(--muted); font-weight: 700; }
+    .quiz .qt { font-family: var(--display); font-weight: 700; color: var(--navy); font-size: 1.08rem; line-height: 1.35; margin: 4px 0 14px; }
+    .quiz .opts { display: grid; gap: 8px; }
+    .quiz .opt { text-align: left; font: inherit; font-size: 0.98rem; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); cursor: pointer; }
+    .quiz .opt:hover:not(:disabled) { border-color: var(--blue); }
+    .quiz .opt:focus-visible { outline: 3px solid #FBBF24; outline-offset: 2px; }
+    .quiz .opt:disabled { cursor: default; }
+    .quiz .opt.ok { border-color: #15803D; background: #F0FDF4; color: #14532D; font-weight: 700; }
+    .quiz .opt.no { border-color: #B91C1C; background: #FEF2F2; color: #7F1D1D; }
+    .quiz .fb { margin-top: 12px; font-size: 0.95rem; line-height: 1.55; padding: 12px 14px; border-radius: 10px; background: var(--bg-alt); }
+    .quiz .fb b { color: var(--navy); }
+    .quiz .nav { display: flex; justify-content: flex-end; margin-top: 14px; }
+    .quiz .btn[disabled] { opacity: .4; cursor: default; }
+    .quiz .score { font-family: var(--display); font-weight: 800; font-size: 2rem; color: var(--navy); }
     .hist b { color: var(--navy); margin-right: 6px; }
   </style>
 </head>
@@ -256,6 +276,54 @@
       <li>Na compra na planta, leia no memorial de incorporação a fração ideal da sua unidade.</li>
       <li>Antes de aceitar o rateio do condomínio, confira na convenção se ele segue a fração ideal ou outro critério.</li>
     </ul>
+
+    <section class="quiz" id="quiz" aria-label="Quiz de revisão">
+      <span class="k">Teste o que você aprendeu</span>
+      <h2>Quiz: 10 perguntas</h2>
+      <p class="sub">Escolha uma resposta para ver a explicação e o artigo da lei. Nada é gravado.</p>
+      <div class="bar" aria-hidden="true"><i></i></div>
+      <div class="qbody" aria-live="polite"></div>
+      <noscript><p>Ative o JavaScript para fazer o quiz.</p></noscript>
+    </section>
+    <script>
+    (function () {
+      var Q = [{"q": "O que é gleba?", "o": ["Um lote com casa construída", "A área que ainda não foi parcelada", "Uma unidade de condomínio de lotes", "A fração ideal de um prédio"], "a": 1, "e": "Gleba é o ponto de partida do parcelamento. A Lei 6.766/1979 define loteamento e desmembramento como subdivisão de gleba em lotes (art. 2º, §§1º e 2º)."}, {"q": "Para a Lei 6.766/1979, o que é lote?", "o": ["Qualquer terreno com matrícula própria", "Terreno servido de infraestrutura básica, com dimensões dentro dos índices urbanísticos da zona", "Terreno de até 500 m²", "Área cercada e murada"], "a": 1, "e": "É a definição do art. 2º, §4º."}, {"q": "Qual destes itens NÃO está na lista de infraestrutura básica do art. 2º, §5º?", "o": ["Drenagem das águas pluviais", "Iluminação pública", "Praça com equipamentos de lazer", "Abastecimento de água potável"], "a": 2, "e": "O §5º lista drenagem, iluminação pública, esgotamento sanitário, água potável, energia elétrica e vias de circulação."}, {"q": "Pode-se vender lote de um loteamento ainda não registrado?", "o": ["Sim, com contrato de gaveta", "Sim, se a prefeitura já aprovou", "Não, a lei proíbe", "Sim, com desconto"], "a": 2, "e": "Art. 37 da Lei 6.766/1979. O loteamento precisa ser aprovado e registrado (art. 18) antes da venda dos lotes."}, {"q": "Um lote pode ser unidade de um condomínio?", "o": ["Não, lote é sempre imóvel autônomo", "Sim, no condomínio de lotes", "Só em zona rural", "Só se tiver casa construída"], "a": 1, "e": "Lei 6.766/1979, art. 2º, §7º, e Código Civil, art. 1.358-A: o lote pode ser imóvel autônomo ou unidade de condomínio de lotes."}, {"q": "O que é unidade autônoma?", "o": ["A parte de propriedade exclusiva dentro de um condomínio", "A área comum do prédio", "O terreno antes da incorporação", "A vaga de visitante"], "a": 0, "e": "Código Civil, art. 1.331: num condomínio há partes exclusivas, as unidades autônomas, e partes comuns."}, {"q": "A fração ideal pode ser vendida separada do apartamento?", "o": ["Sim, a qualquer tempo", "Sim, se o síndico autorizar", "Não, ela é inseparável da unidade", "Só depois do habite-se"], "a": 2, "e": "Art. 1.331, §3º: a cada unidade cabe, como parte inseparável, uma fração ideal no solo e nas partes comuns."}, {"q": "Se a convenção não disser outra coisa, como se rateiam as despesas do condomínio?", "o": ["Em partes iguais entre as unidades", "Na proporção das frações ideais", "Pelo número de moradores", "Pelo andar de cada unidade"], "a": 1, "e": "Código Civil, art. 1.336, I."}, {"q": "Uma vaga de garagem pode ser vendida a quem não é do condomínio?", "o": ["Sim, livremente", "Não, nunca", "Só se a convenção autorizar expressamente", "Só para parentes de condôminos"], "a": 2, "e": "Art. 1.331, §1º: os abrigos para veículos não podem ser vendidos ou alugados a estranhos ao condomínio, salvo autorização expressa na convenção."}, {"q": "Na venda na planta, o que a incorporadora negocia depois de registrar a incorporação?", "o": ["Apartamentos prontos, com matrícula própria", "As frações ideais de terreno ligadas às futuras unidades", "Só o terreno inteiro", "Cotas da empresa"], "a": 1, "e": "Lei 4.591/1964, art. 32: a incorporadora só pode alienar as frações ideais e acessões das futuras unidades depois do registro do memorial de incorporação."}];
+      var root = document.getElementById('quiz'), body = root.querySelector('.qbody'), bar = root.querySelector('.bar i');
+      var i = 0, hits = 0;
+      function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+      function show() {
+        bar.style.width = (i / Q.length * 100) + '%';
+        if (i === Q.length) {
+          var msg = hits >= 9 ? 'Excelente. Você domina o assunto.' : hits >= 7 ? 'Muito bom. Releia os pontos que errou.' : 'Vale reler o artigo e tentar de novo.';
+          body.innerHTML = '<p class="qn">Resultado</p><p class="score">' + hits + ' de ' + Q.length + '</p><p>' + msg + '</p><div class="nav" style="justify-content:flex-start"><button type="button" class="btn btn-navy" id="qre">Refazer o quiz</button></div>';
+          document.getElementById('qre').onclick = function () { i = 0; hits = 0; show(); root.scrollIntoView({ behavior: 'smooth' }); };
+          return;
+        }
+        var q0 = Q[i], ord = q0.o.map(function (_, k) { return k; });
+        for (var j = ord.length - 1; j > 0; j--) { var r = Math.floor(Math.random() * (j + 1)), t = ord[j]; ord[j] = ord[r]; ord[r] = t; }
+        var q = { q: q0.q, e: q0.e, o: ord.map(function (k) { return q0.o[k]; }), a: ord.indexOf(q0.a) };
+        var h = '<p class="qn">Pergunta ' + (i + 1) + ' de ' + Q.length + '</p><p class="qt">' + esc(q.q) + '</p><div class="opts">';
+        q.o.forEach(function (t, k) { h += '<button type="button" class="opt" data-k="' + k + '">' + esc(t) + '</button>'; });
+        h += '</div><div class="fb" hidden></div><div class="nav"><button type="button" class="btn btn-navy" id="qnx" disabled>' + (i + 1 === Q.length ? 'Ver resultado' : 'Próxima') + '</button></div>';
+        body.innerHTML = h;
+        var opts = body.querySelectorAll('.opt'), fb = body.querySelector('.fb'), nx = document.getElementById('qnx');
+        opts.forEach(function (b) {
+          b.onclick = function () {
+            var k = +b.getAttribute('data-k'), ok = k === q.a;
+            if (ok) hits++;
+            opts.forEach(function (x) { x.disabled = true; });
+            opts[q.a].classList.add('ok');
+            if (!ok) b.classList.add('no');
+            fb.innerHTML = '<b>' + (ok ? 'Certo.' : 'Não é essa.') + '</b> ' + esc(q.e);
+            fb.hidden = false; nx.disabled = false; nx.focus();
+          };
+        });
+        nx.onclick = function () { i++; show(); };
+      }
+      show();
+    })();
+    </script>
+
 
     <p>Se você está avaliando uma gleba ou um lote para incorporar, fale comigo.</p>
     <div class="btns">
