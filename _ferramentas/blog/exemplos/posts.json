@@ -1,0 +1,8 @@
+[
+ {"slug": "o-que-e-imovel", "src": "o-que-e-imovel.html", "quiz": "o-que-e-imovel.json", "date": "2026-12-14",
+  "title": "O que é imóvel, para a lei, e como alguém se torna dono de um",
+  "desc": "O conceito de imóvel no Código Civil, a diferença entre posse, propriedade e direito real, e o caminho da compra até o registro, com exemplo em Fortaleza."},
+ {"slug": "terreno-gleba-lote-unidade-autonoma-fracao-ideal", "src": "terreno-gleba-lote.html", "quiz": "terreno-gleba-lote.json", "date": "2026-12-14",
+  "title": "Terreno, gleba, lote, unidade autônoma e fração ideal: qual a diferença",
+  "desc": "O que cada termo significa na lei, onde está definido e quando cada um ganha matrícula própria, com exemplo em Fortaleza."}
+]

@@ -1,0 +1,46 @@
+<section class="quiz" id="quiz" aria-label="Quiz de revisão">
+      <span class="k">Teste o que você aprendeu</span>
+      <h2>Quiz: 10 perguntas</h2>
+      <p class="sub">Escolha uma resposta para ver a explicação e o artigo da lei. Nada é gravado.</p>
+      <div class="bar" aria-hidden="true"><i></i></div>
+      <div class="qbody" aria-live="polite"></div>
+      <noscript><p>Ative o JavaScript para fazer o quiz.</p></noscript>
+    </section>
+    <script>
+    (function () {
+      var Q = __DATA__;
+      var root = document.getElementById('quiz'), body = root.querySelector('.qbody'), bar = root.querySelector('.bar i');
+      var i = 0, hits = 0;
+      function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+      function show() {
+        bar.style.width = (i / Q.length * 100) + '%';
+        if (i === Q.length) {
+          var msg = hits >= 9 ? 'Excelente. Você domina o assunto.' : hits >= 7 ? 'Muito bom. Releia os pontos que errou.' : 'Vale reler o artigo e tentar de novo.';
+          body.innerHTML = '<p class="qn">Resultado</p><p class="score">' + hits + ' de ' + Q.length + '</p><p>' + msg + '</p><div class="nav" style="justify-content:flex-start"><button type="button" class="btn btn-navy" id="qre">Refazer o quiz</button></div>';
+          document.getElementById('qre').onclick = function () { i = 0; hits = 0; show(); root.scrollIntoView({ behavior: 'smooth' }); };
+          return;
+        }
+        var q0 = Q[i], ord = q0.o.map(function (_, k) { return k; });
+        for (var j = ord.length - 1; j > 0; j--) { var r = Math.floor(Math.random() * (j + 1)), t = ord[j]; ord[j] = ord[r]; ord[r] = t; }
+        var q = { q: q0.q, e: q0.e, o: ord.map(function (k) { return q0.o[k]; }), a: ord.indexOf(q0.a) };
+        var h = '<p class="qn">Pergunta ' + (i + 1) + ' de ' + Q.length + '</p><p class="qt">' + esc(q.q) + '</p><div class="opts">';
+        q.o.forEach(function (t, k) { h += '<button type="button" class="opt" data-k="' + k + '">' + esc(t) + '</button>'; });
+        h += '</div><div class="fb" hidden></div><div class="nav"><button type="button" class="btn btn-navy" id="qnx" disabled>' + (i + 1 === Q.length ? 'Ver resultado' : 'Próxima') + '</button></div>';
+        body.innerHTML = h;
+        var opts = body.querySelectorAll('.opt'), fb = body.querySelector('.fb'), nx = document.getElementById('qnx');
+        opts.forEach(function (b) {
+          b.onclick = function () {
+            var k = +b.getAttribute('data-k'), ok = k === q.a;
+            if (ok) hits++;
+            opts.forEach(function (x) { x.disabled = true; });
+            opts[q.a].classList.add('ok');
+            if (!ok) b.classList.add('no');
+            fb.innerHTML = '<b>' + (ok ? 'Certo.' : 'Não é essa.') + '</b> ' + esc(q.e);
+            fb.hidden = false; nx.disabled = false; nx.focus();
+          };
+        });
+        nx.onclick = function () { i++; show(); };
+      }
+      show();
+    })();
+    </script>
