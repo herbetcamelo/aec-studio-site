@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O que é imóvel, para a lei, e como alguém se torna dono de um — Blog AEC Studio</title>
+  <meta name="description" content="O conceito de imóvel no Código Civil, a diferença entre posse, propriedade e direito real, e o caminho da compra até o registro, com exemplo em Fortaleza." />
+  <link rel="canonical" href="https://aecstudio.xyz/blog/o-que-e-imovel/" />
+  <meta name="theme-color" content="#0F172A" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="O que é imóvel, para a lei, e como alguém se torna dono de um" />
+  <meta property="og:description" content="O conceito de imóvel no Código Civil, a diferença entre posse, propriedade e direito real, e o caminho da compra até o registro, com exemplo em Fortaleza." />
+  <meta property="og:url" content="https://aecstudio.xyz/blog/o-que-e-imovel/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "O que é imóvel, para a lei, e como alguém se torna dono de um",
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "inLanguage": "pt-BR",
+    "author": { "@type": "Person", "name": "Herbet Hermorgenes Batista dos Santos", "jobTitle": "Engenheiro civil", "image": "https://aecstudio.xyz/img/herbet-batista.jpg" },
+    "publisher": { "@type": "Organization", "name": "AEC Studio", "url": "https://aecstudio.xyz/" },
+    "mainEntityOfPage": "https://aecstudio.xyz/blog/o-que-e-imovel/"
+  }
+  </script>
+
+  <script>
+    window.AEC_ADS = { id: 'AW-11205778941', label: 'lu9FCLPuqJgdEP27qt8p' };
+    (function () {
+      var gs = document.createElement('script');
+      gs.async = true;
+      gs.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.AEC_ADS.id;
+      document.head.appendChild(gs);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', window.AEC_ADS.id);
+    })();
+    window.aecTrackLead = function (origem) {
+      if (window.gtag) gtag('event', 'conversion', { send_to: window.AEC_ADS.id + '/' + window.AEC_ADS.label, event_label: origem });
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Layout: coluna de leitura de ~68 caracteres, ilustrações na largura da coluna */
+    :root {
+      --navy: #0F172A;
+      --blue: #1E3A8A;
+      --copper: #B45309;
+      --copper-soft: #FEF3E7;
+      --green: #1FAF55;
+      --ink: #1F2937;
+      --muted: #5B6472;
+      --line: #E5E7EB;
+      --bg: #FFFFFF;
+      --bg-alt: #F7F8FA;
+      --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      --display: Montserrat, system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--serif); color: var(--ink); background: var(--bg); font-size: 19px; line-height: 1.7; }
+    a { color: var(--blue); }
+    .top { background: var(--navy); color: #fff; font-family: var(--sans); }
+    .top .in { max-width: 1080px; margin: 0 auto; padding: 0 20px; height: 60px; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; }
+    .brand b { font-family: var(--display); letter-spacing: 0.14em; font-size: 0.9rem; }
+    .brand small { display: block; font-size: 0.6rem; letter-spacing: 0.2em; opacity: 0.6; text-transform: uppercase; }
+    .top nav a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem; margin-left: 18px; }
+
+    article { max-width: 720px; margin: 0 auto; padding: 48px 20px 24px; }
+    .kicker { font-family: var(--sans); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--copper); }
+    h1 { font-family: var(--display); font-weight: 800; font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.15; color: var(--navy); margin: 12px 0 18px; text-wrap: balance; }
+    .meta { font-family: var(--sans); font-size: 0.88rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 16px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+    .answer { font-size: 1.18rem; margin: 26px 0; color: var(--navy); }
+    h2 { font-family: var(--display); font-weight: 800; font-size: 1.5rem; line-height: 1.25; color: var(--navy); margin: 44px 0 14px; text-wrap: balance; }
+    h3 { font-family: var(--display); font-weight: 700; font-size: 1.1rem; color: var(--navy); margin: 26px 0 8px; }
+    p { margin: 0 0 16px; }
+    ul, ol { margin: 0 0 18px 1.2em; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--navy); }
+
+    .box30 { background: var(--bg-alt); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; margin: 26px 0; font-family: var(--sans); font-size: 1rem; line-height: 1.6; }
+    .box30 b.t { display: block; font-family: var(--display); color: var(--navy); margin-bottom: 8px; }
+    .box30 ul { margin-bottom: 0; }
+
+    figure { margin: 28px 0; }
+    figure svg { width: 100%; height: auto; display: block; }
+    figcaption { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+
+    .tbl { overflow-x: auto; margin: 20px 0; }
+    table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: var(--bg-alt); color: var(--navy); }
+    td.n, th.n { text-align: right; white-space: nowrap; }
+    tr.tot td { font-weight: 700; color: var(--navy); }
+
+    .note { font-family: var(--sans); font-size: 0.9rem; background: var(--copper-soft); border-left: 4px solid var(--copper); padding: 12px 14px; border-radius: 8px; color: #78350F; margin: 18px 0; }
+
+    .check { list-style: none; margin-left: 0; }
+    .check li { padding-left: 30px; position: relative; }
+    .check li::before { content: ""; position: absolute; left: 0; top: 0.42em; width: 16px; height: 16px; border: 2px solid var(--copper); border-radius: 4px; }
+
+    .guide { margin: 40px 0; border: 2px solid var(--navy); border-radius: 18px; padding: 26px 24px; font-family: var(--sans); }
+    .guide .k { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--copper); }
+    .guide h3 { margin-top: 6px; font-size: 1.3rem; }
+    .guide ol { font-size: 0.98rem; }
+    .guide .price { font-family: var(--display); font-weight: 800; font-size: 1.6rem; color: var(--navy); }
+    .guide .small { font-size: 0.85rem; color: var(--muted); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-family: var(--sans); font-weight: 800; font-size: 1rem; text-decoration: none; padding: 14px 20px; border-radius: 12px; }
+    .btn-navy { background: var(--navy); color: #fff; }
+    .btn-wa { background: var(--green); color: #fff; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn:focus-visible { outline: 3px solid #FBBF24; outline-offset: 2px; }
+
+    .author { display: flex; gap: 16px; align-items: flex-start; border-top: 1px solid var(--line); padding-top: 24px; margin-top: 40px; font-family: var(--sans); font-size: 0.95rem; }
+    .author .av { flex: 0 0 72px; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; background: var(--navy); }
+    .author p { margin: 0; color: var(--muted); }
+    .author b { color: var(--navy); }
+
+    .sources { font-family: var(--sans); font-size: 0.88rem; color: var(--muted); }
+    .sources li { margin-bottom: 4px; }
+    .disc { font-family: var(--sans); font-size: 0.82rem; color: var(--muted); margin-top: 20px; }
+
+    footer { background: #0B1222; color: rgba(255,255,255,0.55); font-family: var(--sans); font-size: 0.88rem; padding: 28px 20px 36px; margin-top: 40px; }
+    footer .in { max-width: 1080px; margin: 0 auto; }
+    footer a { color: rgba(255,255,255,0.75); }
+
+    @media (max-width: 480px) {
+      body { font-size: 18px; }
+      .brand small { display: none; }
+      .top nav a { margin-left: 12px; font-size: 0.85rem; }
+    }
+
+    .legal { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 10px; padding: 16px 20px; margin: 22px 0; font-family: var(--sans); font-size: 0.95rem; line-height: 1.55; }
+    .legal b.t { display: block; font-family: var(--display); color: var(--navy); margin-bottom: 6px; }
+    .legal ul { margin-bottom: 0; }
+    .hist { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 18px; }
+    .quiz { margin: 40px 0; border: 2px solid var(--navy); border-radius: 18px; padding: 24px 22px; font-family: var(--sans); }
+    .quiz .k { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--copper); }
+    .quiz h2 { margin: 6px 0 4px; font-size: 1.35rem; }
+    .quiz .sub { color: var(--muted); font-size: 0.92rem; margin-bottom: 14px; }
+    .quiz .bar { height: 6px; background: var(--line); border-radius: 3px; margin-bottom: 18px; overflow: hidden; }
+    .quiz .bar i { display: block; height: 100%; background: var(--copper); width: 0; transition: width .25s; }
+    .quiz .qn { font-size: 0.8rem; color: var(--muted); font-weight: 700; }
+    .quiz .qt { font-family: var(--display); font-weight: 700; color: var(--navy); font-size: 1.08rem; line-height: 1.35; margin: 4px 0 14px; }
+    .quiz .opts { display: grid; gap: 8px; }
+    .quiz .opt { text-align: left; font: inherit; font-size: 0.98rem; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); cursor: pointer; }
+    .quiz .opt:hover:not(:disabled) { border-color: var(--blue); }
+    .quiz .opt:focus-visible { outline: 3px solid #FBBF24; outline-offset: 2px; }
+    .quiz .opt:disabled { cursor: default; }
+    .quiz .opt.ok { border-color: #15803D; background: #F0FDF4; color: #14532D; font-weight: 700; }
+    .quiz .opt.no { border-color: #B91C1C; background: #FEF2F2; color: #7F1D1D; }
+    .quiz .fb { margin-top: 12px; font-size: 0.95rem; line-height: 1.55; padding: 12px 14px; border-radius: 10px; background: var(--bg-alt); }
+    .quiz .fb b { color: var(--navy); }
+    .quiz .nav { display: flex; justify-content: flex-end; margin-top: 14px; }
+    .quiz .btn[disabled] { opacity: .4; cursor: default; }
+    .quiz .score { font-family: var(--display); font-weight: 800; font-size: 2rem; color: var(--navy); }
+    .hist b { color: var(--navy); margin-right: 6px; }
+  </style>
+</head>
+<body>
+
+  <header class="top">
+    <div class="in">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 48 48" width="32" height="32" aria-hidden="true"><polygon points="24,2 44,14 44,34 24,46 4,34 4,14" fill="none" stroke="#fff" stroke-width="2.2" opacity="0.8"/><line x1="24" y1="14" x2="19" y2="28" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="24" y1="14" x2="29" y2="28" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="19" y1="28" x2="29" y2="28" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><line x1="24" y1="18" x2="24" y2="26" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/></svg>
+        <span><b>AEC STUDIO</b><small>Blog</small></span>
+      </a>
+      <nav><a href="/blog/">Blog</a><a href="/laudo-redutor-de-ajuste/">Laudos</a></nav>
+    </div>
+  </header>
+
+  <article>
+    <span class="kicker">Trilha 0 · Fundamentos jurídicos</span>
+    <h1>O que é imóvel, para a lei, e como alguém se torna dono de um</h1>
+    <div class="meta"><span>Por Herbet Batista, engenheiro civil</span><span>Publicado em 14/12/2026</span><span>Atualizado em 14/12/2026 · Revisado por Herbet Batista</span><span>Leitura de 11 minutos</span></div>
+
+    <p class="answer">Para o Código Civil, imóvel é o solo e tudo o que se incorpora a ele, de forma natural ou artificial. A lei também trata como imóveis alguns direitos, como os direitos reais sobre imóveis e a herança ainda não partilhada. E, entre vivos, só se torna dono quem registra o título no Registro de Imóveis: o contrato sozinho não transfere a propriedade.</p>
+
+    <div class="box30">
+      <b class="t">Em 30 segundos</b>
+      <ul>
+        <li><strong>Imóvel</strong> é o solo e o que se incorpora a ele (art. 79 do Código Civil).</li>
+        <li>Alguns <strong>direitos</strong> são imóveis por força de lei, como a hipoteca, o usufruto e a herança antes da partilha (art. 80).</li>
+        <li><strong>Contrato não é registro.</strong> A compra e venda cria obrigações; a propriedade só passa com o registro (arts. 1.227 e 1.245).</li>
+        <li>Acima de 30 salários mínimos, o negócio exige <strong>escritura pública</strong>, salvo exceção legal, como os contratos do financiamento imobiliário (art. 108 do Código Civil e art. 38 da Lei 9.514/1997).</li>
+        <li>O que pode ser construído no imóvel é decidido pelo <strong>município</strong>. Em Fortaleza, o novo Plano Diretor passa a valer em maio de 2027.</li>
+      </ul>
+    </div>
+
+    <div class="legal">
+      <b class="t">Base legal</b>
+      <ul>
+        <li>Código Civil (Lei 10.406/2002): arts. 79 a 84 (bens imóveis e móveis), 108 (escritura pública), 1.196 (posse), 1.225 (direitos reais), 1.227 a 1.230 (propriedade), 1.238 (usucapião), 1.245 a 1.248 (registro e acessão), 1.417 (promitente comprador), 1.784 e 1.793 (herança).</li>
+        <li>Lei 6.015/1973 (Registros Públicos): matrícula e registro.</li>
+        <li>Lei 13.097/2015, arts. 54 e 55: concentração dos atos na matrícula.</li>
+        <li>Lei 4.591/1964 (incorporações) e Lei 9.514/1997, art. 38 (instrumento particular com efeito de escritura).</li>
+        <li>Código Tributário Nacional, arts. 32 (zona urbana) e 35 a 42 (ITBI), com a redação da LC 227/2026.</li>
+        <li>STF, Tema 1.124: o ITBI só é devido com o registro da transferência.</li>
+      </ul>
+    </div>
+
+    <h2>O conceito: o solo e o que se incorpora a ele</h2>
+    <p>O art. 79 do Código Civil é curto: <em>são bens imóveis o solo e tudo quanto se lhe incorporar natural ou artificialmente</em>. Natural é a árvore que nasce, a nascente, a ilha que se forma. Artificial é o que alguém constrói ou planta: a casa, o prédio, o muro, o pomar.</p>
+    <p>O critério é a incorporação, não o tamanho nem o valor. Os arts. 81 e 84 mostram isso nos casos de fronteira:</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Situação</th><th>Para a lei</th><th>Artigo</th></tr></thead>
+        <tbody>
+          <tr><td>Bloco cerâmico ou aço na obra, ainda não usados</td><td>Móvel</td><td>84</td></tr>
+          <tr><td>O mesmo material depois de assentado na parede</td><td>Imóvel, porque se incorporou</td><td>79</td></tr>
+          <tr><td>Material retirado de um prédio para voltar a ele</td><td>Continua imóvel</td><td>81, II</td></tr>
+          <tr><td>Material que sobrou de uma demolição</td><td>Volta a ser móvel</td><td>84</td></tr>
+          <tr><td>Edificação removida inteira, sem perder a unidade, para outro local</td><td>Continua imóvel</td><td>81, I</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Direitos que a lei chama de imóveis</h3>
+    <p>O art. 80 vai além das coisas físicas e considera imóveis, para efeitos legais:</p>
+    <ul>
+      <li><strong>os direitos reais sobre imóveis e as ações que os asseguram</strong>, como a hipoteca, o usufruto, a servidão e o direito do promitente comprador;</li>
+      <li><strong>o direito à sucessão aberta</strong>, isto é, a herança enquanto não é partilhada, mesmo que só tenha dinheiro e carros.</li>
+    </ul>
+    <p>A consequência prática é de forma. Como a herança é imóvel por lei, a cessão de direitos hereditários exige escritura pública (art. 1.793). Quem compra "os direitos" de um herdeiro por contrato particular compra mal.</p>
+
+    <h2>O que o dono do solo tem, e o que ele não tem</h2>
+    <p>A propriedade do solo abrange o espaço aéreo e o subsolo, na altura e na profundidade úteis ao seu uso (art. 1.229). Mas ela não inclui jazidas, minas e demais recursos minerais, potenciais de energia hidráulica nem monumentos arqueológicos (art. 1.230), que são da União. O dono pode usar, sem transformação industrial, recursos de emprego imediato na construção civil, como areia e cascalho do próprio terreno, nos limites da lei.</p>
+    <p>A propriedade também tem uma função. O Código manda exercê-la de acordo com suas finalidades econômicas e sociais e com a preservação do meio ambiente (art. 1.228, §1º), e a Constituição entrega aos municípios o plano diretor. É ali, e na lei de uso e ocupação do solo, que se decide quanto, o quê e com que altura se pode construir em cada terreno.</p>
+    <div class="note"><strong>Em Fortaleza, agora:</strong> o novo Plano Diretor (LC 450, de 27/11/2025) teve a vigência adiada pela Câmara para maio de 2027. Enquanto isso, continuam valendo o Plano Diretor de 2009 (LC 62/2009) e a Lei de Parcelamento, Uso e Ocupação do Solo (LC 236/2017). A nova lei de uso e ocupação do solo foi protocolada na Câmara em 08/12/2026. Antes de comprar terreno para construir, confira qual regra vale na data do seu projeto.</div>
+
+    <h2>Urbano ou rural: não é só onde fica</h2>
+    <p>Existem dois critérios na lei, e eles podem dar respostas diferentes para o mesmo imóvel:</p>
+    <ul>
+      <li><strong>Localização</strong> (Código Tributário Nacional, art. 32): para o IPTU, é urbano o imóvel na zona urbana definida em lei municipal, com ao menos dois melhoramentos públicos, como calçamento, água, esgoto, iluminação ou escola próxima.</li>
+      <li><strong>Destinação</strong> (Estatuto da Terra, Lei 4.504/1964, art. 4º): é rural o imóvel que se destina à exploração agrícola, pecuária, extrativa ou agroindustrial, onde quer que esteja.</li>
+    </ul>
+    <p>Para quem incorpora ou loteia, a regra que decide o negócio é a da Lei 6.766/1979, art. 3º: só se pode parcelar o solo para fins urbanos em zona urbana, de expansão urbana ou de urbanização específica, definida pelo plano diretor ou aprovada por lei municipal. Gleba rural fora dessas zonas não vira loteamento só porque o dono quer.</p>
+
+    <h2>Posse, propriedade e direito real</h2>
+    <p>Três palavras que se confundem no dia a dia, e que a lei separa:</p>
+    <ul>
+      <li><strong>Posse</strong> é o exercício de fato de algum dos poderes do dono, como morar, alugar ou cercar (art. 1.196). Pode existir sem propriedade.</li>
+      <li><strong>Propriedade</strong> é o direito de usar, gozar, dispor e reaver a coisa. Em imóveis, prova-se pela matrícula.</li>
+      <li><strong>Direitos reais</strong> são a propriedade e os direitos sobre coisa alheia listados no art. 1.225: superfície, servidão, usufruto, uso, habitação, direito do promitente comprador, hipoteca, anticrese, laje, concessões de uso e outros. Valem contra todos, e não só contra quem assinou o contrato.</li>
+    </ul>
+    <p>Um contrato de compra e venda gera um direito pessoal: o vendedor fica obrigado a transferir. O direito real só nasce com o registro. É por isso que o art. 1.227 diz que os direitos reais sobre imóveis, constituídos entre vivos, só se adquirem com o registro no Cartório de Registro de Imóveis.</p>
+
+    <h2>Como alguém se torna dono de um imóvel</h2>
+    <p>A lei prevê vários caminhos. Os que mais aparecem na incorporação são estes:</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Caminho</th><th>Como funciona</th><th>Base</th></tr></thead>
+        <tbody>
+          <tr><td>Registro do título</td><td>Compra e venda, doação, permuta ou dação em pagamento. A propriedade passa quando o título é registrado na matrícula. Até lá, o vendedor continua sendo tido como dono.</td><td>CC, art. 1.245</td></tr>
+          <tr><td>Usucapião</td><td>Posse prolongada, mansa e pacífica, nas condições da lei. Na extraordinária, quinze anos, sem precisar de título nem de boa-fé. Pode ser judicial ou no próprio cartório.</td><td>CC, arts. 1.238 e seguintes</td></tr>
+          <tr><td>Acessão</td><td>O que se constrói ou planta no terreno passa, em regra, a pertencer ao dono do terreno. É a base jurídica de toda obra.</td><td>CC, art. 1.248</td></tr>
+          <tr><td>Herança</td><td>Com a morte, a herança passa logo aos herdeiros. Para vender o imóvel, porém, é preciso inventário e registro da partilha.</td><td>CC, art. 1.784</td></tr>
+          <tr><td>Arrematação</td><td>Compra em leilão judicial ou extrajudicial. A carta de arrematação também precisa ser registrada.</td><td>CPC e Lei 6.015</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Em todos os casos, a matrícula precisa contar a história sem saltos: quem vende tem de constar como dono. Esse é o princípio da continuidade da Lei de Registros Públicos. Por isso um herdeiro não consegue vender direto o imóvel que ainda está no nome do pai.</p>
+
+    <h2>O caminho de uma compra, passo a passo</h2>
+    <ol>
+      <li><strong>Pesquisa da matrícula e do vendedor.</strong> Desde a Lei 13.097/2015, o que interessa ao comprador de boa-fé deve estar na matrícula: ações, penhoras, indisponibilidades e restrições. Em regra, o que não está averbado não pode ser oposto a ele. A regra tem exceções, por isso a pesquisa do vendedor continua necessária. A due diligence completa terá um artigo próprio nesta trilha.</li>
+      <li><strong>Contrato ou promessa de compra e venda.</strong> Define preço, prazos e condições. A promessa sem cláusula de arrependimento, registrada, dá ao comprador um direito real à aquisição (art. 1.417).</li>
+      <li><strong>Escritura pública</strong>, quando o imóvel vale mais de 30 salários mínimos (art. 108). A exceção mais comum é o contrato de financiamento imobiliário, que tem efeito de escritura pública (Lei 9.514/1997, art. 38).</li>
+      <li><strong>ITBI.</strong> O STF fixou que o imposto só é devido com o registro da transferência (Tema 1.124). Na prática, os municípios cobram antes da escritura. A LC 227/2026 tentou permitir que cada município antecipasse a cobrança com alíquota menor, mas o trecho foi vetado, e o veto ainda não foi apreciado pelo Congresso.</li>
+      <li><strong>Registro na matrícula.</strong> É o ato que transfere a propriedade. A partir dele, o comprador é dono.</li>
+    </ol>
+
+    <h2>Exemplo em Fortaleza: o apartamento na planta</h2>
+    <p>Uma família compra um apartamento na planta em Fortaleza. O que ela tem em mãos muda ao longo da obra:</p>
+    <ol>
+      <li><strong>Antes do lançamento.</strong> Existe só o terreno, com sua matrícula. A incorporadora precisa registrar a incorporação nessa matrícula antes de vender qualquer unidade (Lei 4.591/1964, art. 32). Quem vai comprar pode pedir a certidão da matrícula pela plataforma oficial dos cartórios, o RI Digital, informando o cartório de registro de imóveis da zona onde está o terreno.</li>
+      <li><strong>Na assinatura.</strong> A família assina uma promessa de compra e venda. Ela ainda não é dona do apartamento, que nem existe. Tem um direito sobre uma futura unidade e a fração ideal de terreno ligada a ela. Se a promessa for registrada, esse direito vale contra todos.</li>
+      <li><strong>Depois do habite-se.</strong> A construção é averbada, o condomínio é instituído e cada apartamento ganha matrícula própria.</li>
+      <li><strong>Na quitação ou no financiamento.</strong> Vem a escritura, ou o contrato do banco com efeito de escritura, o ITBI pago à Secretaria das Finanças (Sefin) e o registro. Só então a família é dona.</li>
+    </ol>
+    <p>A diferença entre terreno, fração ideal e unidade autônoma, que aparece nesse exemplo, é o assunto do <a href="/blog/terreno-gleba-lote-unidade-autonoma-fracao-ideal/">próximo artigo</a>.</p>
+
+    <h2>Como aplicar</h2>
+    <ul class="check">
+      <li>Antes de qualquer sinal, peça a certidão atualizada da matrícula e leia todas as averbações.</li>
+      <li>Confira se quem vende é quem consta como dono na matrícula. Se não for, descubra qual registro falta.</li>
+      <li>Na compra na planta, confirme que a incorporação está registrada na matrícula do terreno.</li>
+      <li>Herança só se compra por escritura pública de cessão, e o imóvel só se vende depois da partilha registrada.</li>
+      <li>Registre a escritura logo. Enquanto não registra, o vendedor continua sendo tido como dono.</li>
+      <li>Antes de comprar terreno para construir, confira o zoneamento e os parâmetros na lei municipal vigente.</li>
+    </ul>
+
+    <h2>O que pode mudar</h2>
+    <ul>
+      <li><strong>Reforma do Código Civil.</strong> O PL 4/2025 está em análise numa comissão temporária do Senado e recebeu 893 emendas. Nada dele está em vigor. Se for aprovado, ainda vai para a Câmara.</li>
+      <li><strong>Antecipação do ITBI.</strong> Se o Congresso derrubar o veto ao art. 35-A do CTN, cada município poderá oferecer o pagamento antecipado do imposto na escritura.</li>
+      <li><strong>Fortaleza.</strong> A nova lei de uso e ocupação do solo tramita na Câmara, e o novo Plano Diretor passa a valer em maio de 2027.</li>
+    </ul>
+    <p>Este artigo será revisado quando qualquer um desses pontos mudar.</p>
+
+    <h2>Para aprofundar</h2>
+    <ul>
+      <li>Marcos da Costa Salomão e Christiano Cassettari, <em>Registro de Imóveis</em>: matrícula, registro e princípios registrais.</li>
+      <li>Caio Mário da Silva Pereira, <em>Condomínio e Incorporações</em>, atualizado por Melhim Chalhub: a obra clássica sobre o tema.</li>
+      <li>Melhim Namem Chalhub, <em>Incorporação Imobiliária</em>.</li>
+    </ul>
+
+    <section class="quiz" id="quiz" aria-label="Quiz de revisão">
+      <span class="k">Teste o que você aprendeu</span>
+      <h2>Quiz: 10 perguntas</h2>
+      <p class="sub">Escolha uma resposta para ver a explicação e o artigo da lei. Nada é gravado.</p>
+      <div class="bar" aria-hidden="true"><i></i></div>
+      <div class="qbody" aria-live="polite"></div>
+      <noscript><p>Ative o JavaScript para fazer o quiz.</p></noscript>
+    </section>
+    <script>
+    (function () {
+      var Q = [{"q": "Para o Código Civil, o que é bem imóvel?", "o": ["Só o solo, sem o que está construído nele", "O solo e tudo o que se incorpora a ele, natural ou artificialmente", "Todo bem de valor acima de 30 salários mínimos", "Qualquer bem registrado em cartório"], "a": 1, "e": "É a definição do art. 79 do Código Civil. O critério é a incorporação ao solo, não o valor."}, {"q": "Blocos cerâmicos na obra, ainda não assentados, são bens…", "o": ["Imóveis, porque estão no terreno", "Móveis, até serem empregados na construção", "Imóveis, se já foram pagos", "Móveis só se forem devolvidos ao fornecedor"], "a": 1, "e": "Art. 84: os materiais destinados a uma construção conservam a qualidade de móveis enquanto não forem empregados."}, {"q": "A herança ainda não partilhada, composta só de dinheiro, é tratada pela lei como…", "o": ["Bem móvel, porque é dinheiro", "Bem imóvel, por força de lei", "Bem fungível, sem classificação", "Bem imóvel só se houver casa no espólio"], "a": 1, "e": "Art. 80, II: o direito à sucessão aberta é imóvel para efeitos legais. Por isso, a cessão de direitos hereditários exige escritura pública (art. 1.793)."}, {"q": "Entre vivos, em que momento a propriedade do imóvel passa ao comprador?", "o": ["Na assinatura do contrato de compra e venda", "No pagamento do ITBI", "No registro do título na matrícula", "Na entrega das chaves"], "a": 2, "e": "Arts. 1.227 e 1.245: a propriedade se transfere com o registro do título no Registro de Imóveis."}, {"q": "A escritura foi assinada, mas ainda não foi registrada. Quem a lei considera dono?", "o": ["O comprador", "O vendedor", "Os dois, em condomínio", "O tabelião, até o registro"], "a": 1, "e": "Art. 1.245, §1º: enquanto não se registrar o título, o alienante continua a ser havido como dono."}, {"q": "A partir de qual valor a escritura pública é essencial para a venda de um imóvel, salvo exceção legal?", "o": ["10 salários mínimos", "30 vezes o maior salário mínimo do país", "R$ 100 mil", "Qualquer valor"], "a": 1, "e": "Art. 108 do Código Civil. Uma exceção comum é o contrato de financiamento imobiliário, que tem efeito de escritura (Lei 9.514/1997, art. 38)."}, {"q": "Uma promessa de compra e venda sem cláusula de arrependimento, registrada na matrícula, dá ao comprador…", "o": ["Apenas um direito pessoal contra o vendedor", "Um direito real à aquisição do imóvel", "A propriedade imediata do imóvel", "Isenção de ITBI"], "a": 1, "e": "Art. 1.417: o promitente comprador adquire direito real à aquisição do imóvel, que vale contra todos."}, {"q": "Um herdeiro quer vender um imóvel que ainda está no nome do pai falecido. O que falta?", "o": ["Nada, a herança passa logo aos herdeiros", "Só pagar o ITBI", "Fazer o inventário e registrar a partilha", "Uma procuração dos outros herdeiros"], "a": 2, "e": "A herança passa aos herdeiros com a morte (art. 1.784), mas a matrícula não pode ter saltos: quem vende precisa constar como dono. É o princípio da continuidade da Lei 6.015/1973."}, {"q": "Segundo o STF (Tema 1.124), quando o ITBI é devido?", "o": ["Na assinatura da promessa de compra e venda", "Na lavratura da escritura", "Com o registro da transferência no cartório", "No pagamento da primeira parcela"], "a": 2, "e": "O STF fixou que o fato gerador é o registro. A LC 227/2026 tentou permitir a antecipação opcional, mas o trecho foi vetado e o veto ainda não foi votado."}, {"q": "Uma gleba rural fora de zona urbana ou de expansão urbana pode ser loteada para fins urbanos?", "o": ["Sim, basta o dono querer", "Sim, se tiver mais de 2 hectares", "Não, a lei municipal precisa incluí-la numa dessas zonas", "Sim, desde que se pague o ITR"], "a": 2, "e": "Lei 6.766/1979, art. 3º: só se admite parcelamento para fins urbanos em zona urbana, de expansão urbana ou de urbanização específica, definida pelo plano diretor ou por lei municipal."}];
+      var root = document.getElementById('quiz'), body = root.querySelector('.qbody'), bar = root.querySelector('.bar i');
+      var i = 0, hits = 0;
+      function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+      function show() {
+        bar.style.width = (i / Q.length * 100) + '%';
+        if (i === Q.length) {
+          var msg = hits >= 9 ? 'Excelente. Você domina o assunto.' : hits >= 7 ? 'Muito bom. Releia os pontos que errou.' : 'Vale reler o artigo e tentar de novo.';
+          body.innerHTML = '<p class="qn">Resultado</p><p class="score">' + hits + ' de ' + Q.length + '</p><p>' + msg + '</p><div class="nav" style="justify-content:flex-start"><button type="button" class="btn btn-navy" id="qre">Refazer o quiz</button></div>';
+          document.getElementById('qre').onclick = function () { i = 0; hits = 0; show(); root.scrollIntoView({ behavior: 'smooth' }); };
+          return;
+        }
+        var q0 = Q[i], ord = q0.o.map(function (_, k) { return k; });
+        for (var j = ord.length - 1; j > 0; j--) { var r = Math.floor(Math.random() * (j + 1)), t = ord[j]; ord[j] = ord[r]; ord[r] = t; }
+        var q = { q: q0.q, e: q0.e, o: ord.map(function (k) { return q0.o[k]; }), a: ord.indexOf(q0.a) };
+        var h = '<p class="qn">Pergunta ' + (i + 1) + ' de ' + Q.length + '</p><p class="qt">' + esc(q.q) + '</p><div class="opts">';
+        q.o.forEach(function (t, k) { h += '<button type="button" class="opt" data-k="' + k + '">' + esc(t) + '</button>'; });
+        h += '</div><div class="fb" hidden></div><div class="nav"><button type="button" class="btn btn-navy" id="qnx" disabled>' + (i + 1 === Q.length ? 'Ver resultado' : 'Próxima') + '</button></div>';
+        body.innerHTML = h;
+        var opts = body.querySelectorAll('.opt'), fb = body.querySelector('.fb'), nx = document.getElementById('qnx');
+        opts.forEach(function (b) {
+          b.onclick = function () {
+            var k = +b.getAttribute('data-k'), ok = k === q.a;
+            if (ok) hits++;
+            opts.forEach(function (x) { x.disabled = true; });
+            opts[q.a].classList.add('ok');
+            if (!ok) b.classList.add('no');
+            fb.innerHTML = '<b>' + (ok ? 'Certo.' : 'Não é essa.') + '</b> ' + esc(q.e);
+            fb.hidden = false; nx.disabled = false; nx.focus();
+          };
+        });
+        nx.onclick = function () { i++; show(); };
+      }
+      show();
+    })();
+    </script>
+
+
+    <p>Se você está comprando um terreno para incorporar ou lotear e quer conversar sobre o projeto, fale comigo.</p>
+    <div class="btns">
+      <a class="btn btn-wa" data-lead="blog_o_que_e_imovel" href="https://wa.me/5585991274802?text=Ol%C3%A1%2C%20li%20o%20artigo%20sobre%20o%20que%20%C3%A9%20im%C3%B3vel%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+
+    <div class="author">
+      <img class="av" src="/img/herbet-batista.jpg" width="72" height="72" alt="Foto de Herbet Batista" loading="lazy" decoding="async" />
+      <p><b>Herbet Batista</b> é engenheiro civil pela Universidade Federal do Ceará (CREA-CE 381.079) e especialista em Projetos Urbanos para Loteamentos e Condomínios Urbanísticos (pós-graduação lato sensu, Faculdade Unyleya, 2026). Tem certificações em valuation e métricas de valor (USP/ESALQ) e em viabilidade de empreendimentos e incorporações (FGV). Atua em incorporação e loteamentos e faz avaliações de imóveis no Ceará.</p>
+    </div>
+
+    <h2 style="font-size:1.1rem">Fontes</h2>
+    <ul class="sources">
+      <li><a href="https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm" target="_blank" rel="noopener">Código Civil, texto compilado (Planalto)</a></li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l6766.htm" target="_blank" rel="noopener">Lei 6.766/1979, parcelamento do solo urbano (Planalto)</a></li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13097.htm" target="_blank" rel="noopener">Lei 13.097/2015, arts. 54 e 55 (Planalto)</a></li>
+      <li><a href="https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/18010" target="_blank" rel="noopener">Congresso Nacional: Veto 8/2026 à LC 227/2026, não apreciado</a></li>
+      <li><a href="https://www.mattosfilho.com.br/unico/lc-227-reforma-tributaria/" target="_blank" rel="noopener">Mattos Filho: vetos da LC 227/2026, inclusive o da antecipação do ITBI</a></li>
+      <li><a href="https://www12.senado.leg.br/noticias/materias/2026/11/10/e-falso-que-senado-esteja-votando-as-pressas-a-reforma-do-codigo-civil" target="_blank" rel="noopener">Agência Senado: situação do PL 4/2025</a> e <a href="https://www12.senado.leg.br/radio/1/noticia/2026/11/23/projeto-de-atualizacao-do-codigo-civil-ja-recebeu-quase-900-emendas" target="_blank" rel="noopener">893 emendas</a></li>
+      <li><a href="https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2025/14309/lc_450_plc_0049-25.pdf" target="_blank" rel="noopener">Fortaleza: LC 450/2025, novo Plano Diretor</a></li>
+      <li><a href="https://podernews.com.br/2026/05/21/cmfor-aprova-adiamento-do-novo-plano-diretor/" target="_blank" rel="noopener">Poder News: Câmara adia o Plano Diretor para maio de 2027</a></li>
+      <li><a href="https://mais.opovo.com.br/jornal/politica/2026/12/08/nova-lei-de-uso-e-ocupacao-do-solo-chega-a-camara-de-fortaleza.html" target="_blank" rel="noopener">O Povo: nova lei de uso e ocupação do solo chega à Câmara (08/12/2026)</a></li>
+      <li><a href="https://www.registrodeimoveis.org.br/onr-lanca-a-nova-plataforma-ri-digital" target="_blank" rel="noopener">Registro de Imóveis do Brasil: plataforma RI Digital, do ONR</a></li>
+    </ul>
+    <div class="hist"><b>Histórico de revisões</b> 14/12/2026: primeira versão.</div>
+    <p class="disc">Informações conferidas em fontes oficiais até 12/12/2026. Este artigo é informativo e não substitui a orientação de advogado ou do cartório de registro de imóveis para um caso concreto.</p>
+  </article>
+
+  <footer>
+    <div class="in">
+      <p><b style="color:#fff">AEC Studio</b> — Engenharia e Avaliações Imobiliárias. WhatsApp <a data-lead="rodape_whatsapp" href="https://wa.me/5585991274802" target="_blank" rel="noopener">(85) 99127-4802</a> · <a href="/">Site principal</a> · <a href="/blog/">Blog</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href*="wa.me"]').forEach(function (a) {
+      a.addEventListener('click', function () { window.aecTrackLead(a.getAttribute('data-lead') || 'whatsapp'); });
+    });
+  </script>
+</body>
+</html>
