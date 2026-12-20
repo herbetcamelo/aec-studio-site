@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Due diligence imobiliária (1): o imóvel — Blog AEC Studio</title>
+  <meta name="description" content="O que conferir no imóvel antes de comprar: cadeia de donos, ônus, ações, dívidas de IPTU e condomínio e situação cadastral e física, com exemplo em Fortaleza." />
+  <link rel="canonical" href="https://aecstudio.xyz/blog/due-diligence-imobiliaria-o-imovel/" />
+  <meta name="theme-color" content="#0F172A" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Due diligence imobiliária (1): o imóvel" />
+  <meta property="og:description" content="O que conferir no imóvel antes de comprar: cadeia de donos, ônus, ações, dívidas de IPTU e condomínio e situação cadastral e física, com exemplo em Fortaleza." />
+  <meta property="og:url" content="https://aecstudio.xyz/blog/due-diligence-imobiliaria-o-imovel/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Due diligence imobiliária (1): o imóvel",
+    "datePublished": "2026-12-20",
+    "dateModified": "2026-12-20",
+    "inLanguage": "pt-BR",
+    "author": { "@type": "Person", "name": "Herbet Hermorgenes Batista dos Santos", "jobTitle": "Engenheiro civil", "image": "https://aecstudio.xyz/img/herbet-batista.jpg" },
+    "publisher": { "@type": "Organization", "name": "AEC Studio", "url": "https://aecstudio.xyz/" },
+    "mainEntityOfPage": "https://aecstudio.xyz/blog/due-diligence-imobiliaria-o-imovel/"
+  }
+  </script>
+
+  <script>
+    window.AEC_ADS = { id: 'AW-11205778941', label: 'lu9FCLPuqJgdEP27qt8p' };
+    (function () {
+      var gs = document.createElement('script');
+      gs.async = true;
+      gs.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.AEC_ADS.id;
+      document.head.appendChild(gs);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', window.AEC_ADS.id);
+    })();
+    window.aecTrackLead = function (origem) {
+      if (window.gtag) gtag('event', 'conversion', { send_to: window.AEC_ADS.id + '/' + window.AEC_ADS.label, event_label: origem });
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Layout: coluna de leitura de ~68 caracteres, ilustrações na largura da coluna */
+    :root {
+      --navy: #0F172A;
+      --blue: #1E3A8A;
+      --copper: #B45309;
+      --copper-soft: #FEF3E7;
+      --green: #1FAF55;
+      --ink: #1F2937;
+      --muted: #5B6472;
+      --line: #E5E7EB;
+      --bg: #FFFFFF;
+      --bg-alt: #F7F8FA;
+      --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      --display: Montserrat, system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--serif); color: var(--ink); background: var(--bg); font-size: 19px; line-height: 1.7; }
+    a { color: var(--blue); }
+    .top { background: var(--navy); color: #fff; font-family: var(--sans); }
+    .top .in { max-width: 1080px; margin: 0 auto; padding: 0 20px; height: 60px; display: flex; align-items: center; justify-content: space-between; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; }
+    .brand b { font-family: var(--display); letter-spacing: 0.14em; font-size: 0.9rem; }
+    .brand small { display: block; font-size: 0.6rem; letter-spacing: 0.2em; opacity: 0.6; text-transform: uppercase; }
+    .top nav a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.9rem; margin-left: 18px; }
+
+    article { max-width: 720px; margin: 0 auto; padding: 48px 20px 24px; }
+    .kicker { font-family: var(--sans); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--copper); }
+    h1 { font-family: var(--display); font-weight: 800; font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.15; color: var(--navy); margin: 12px 0 18px; text-wrap: balance; }
+    .meta { font-family: var(--sans); font-size: 0.88rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 16px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+    .answer { font-size: 1.18rem; margin: 26px 0; color: var(--navy); }
+    h2 { font-family: var(--display); font-weight: 800; font-size: 1.5rem; line-height: 1.25; color: var(--navy); margin: 44px 0 14px; text-wrap: balance; }
+    h3 { font-family: var(--display); font-weight: 700; font-size: 1.1rem; color: var(--navy); margin: 26px 0 8px; }
+    p { margin: 0 0 16px; }
+    ul, ol { margin: 0 0 18px 1.2em; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--navy); }
+
+    .box30 { background: var(--bg-alt); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; margin: 26px 0; font-family: var(--sans); font-size: 1rem; line-height: 1.6; }
+    .box30 b.t { display: block; font-family: var(--display); color: var(--navy); margin-bottom: 8px; }
+    .box30 ul { margin-bottom: 0; }
+
+    figure { margin: 28px 0; }
+    figure svg { width: 100%; height: auto; display: block; }
+    figcaption { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+
+    .tbl { overflow-x: auto; margin: 20px 0; }
+    table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: var(--bg-alt); color: var(--navy); }
+    td.n, th.n { text-align: right; white-space: nowrap; }
+    tr.tot td { font-weight: 700; color: var(--navy); }
+
+    .note { font-family: var(--sans); font-size: 0.9rem; background: var(--copper-soft); border-left: 4px solid var(--copper); padding: 12px 14px; border-radius: 8px; color: #78350F; margin: 18px 0; }
+
+    .check { list-style: none; margin-left: 0; }
+    .check li { padding-left: 30px; position: relative; }
+    .check li::before { content: ""; position: absolute; left: 0; top: 0.42em; width: 16px; height: 16px; border: 2px solid var(--copper); border-radius: 4px; }
+
+    .guide { margin: 40px 0; border: 2px solid var(--navy); border-radius: 18px; padding: 26px 24px; font-family: var(--sans); }
+    .guide .k { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--copper); }
+    .guide h3 { margin-top: 6px; font-size: 1.3rem; }
+    .guide ol { font-size: 0.98rem; }
+    .guide .price { font-family: var(--display); font-weight: 800; font-size: 1.6rem; color: var(--navy); }
+    .guide .small { font-size: 0.85rem; color: var(--muted); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-family: var(--sans); font-weight: 800; font-size: 1rem; text-decoration: none; padding: 14px 20px; border-radius: 12px; }
+    .btn-navy { background: var(--navy); color: #fff; }
+    .btn-wa { background: var(--green); color: #fff; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn:focus-visible { outline: 3px solid #FBBF24; outline-offset: 2px; }
+
+    .author { display: flex; gap: 16px; align-items: flex-start; border-top: 1px solid var(--line); padding-top: 24px; margin-top: 40px; font-family: var(--sans); font-size: 0.95rem; }
+    .author .av { flex: 0 0 72px; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; background: var(--navy); }
+    .author p { margin: 0; color: var(--muted); }
+    .author b { color: var(--navy); }
+
+    .sources { font-family: var(--sans); font-size: 0.88rem; color: var(--muted); }
+    .sources li { margin-bottom: 4px; }
+    .disc { font-family: var(--sans); font-size: 0.82rem; color: var(--muted); margin-top: 20px; }
+
+    footer { background: #0B1222; color: rgba(255,255,255,0.55); font-family: var(--sans); font-size: 0.88rem; padding: 28px 20px 36px; margin-top: 40px; }
+    footer .in { max-width: 1080px; margin: 0 auto; }
+    footer a { color: rgba(255,255,255,0.75); }
+
+    @media (max-width: 480px) {
+      body { font-size: 18px; }
+      .brand small { display: none; }
+      .top nav a { margin-left: 12px; font-size: 0.85rem; }
+    }
+
+    .legal { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 10px; padding: 16px 20px; margin: 22px 0; font-family: var(--sans); font-size: 0.95rem; line-height: 1.55; }
+    .legal b.t { display: block; font-family: var(--display); color: var(--navy); margin-bottom: 6px; }
+    .legal ul { margin-bottom: 0; }
+    .hist { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-top: 18px; }
+    .quiz { margin: 40px 0; border: 2px solid var(--navy); border-radius: 18px; padding: 24px 22px; font-family: var(--sans); }
+    .quiz .k { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--copper); }
+    .quiz h2 { margin: 6px 0 4px; font-size: 1.35rem; }
+    .quiz .sub { color: var(--muted); font-size: 0.92rem; margin-bottom: 14px; }
+    .quiz .bar { height: 6px; background: var(--line); border-radius: 3px; margin-bottom: 18px; overflow: hidden; }
+    .quiz .bar i { display: block; height: 100%; background: var(--copper); width: 0; transition: width .25s; }
+    .quiz .qn { font-size: 0.8rem; color: var(--muted); font-weight: 700; }
+    .quiz .qt { font-family: var(--display); font-weight: 700; color: var(--navy); font-size: 1.08rem; line-height: 1.35; margin: 4px 0 14px; }
+    .quiz .opts { display: grid; gap: 8px; }
+    .quiz .opt { text-align: left; font: inherit; font-size: 0.98rem; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); cursor: pointer; }
+    .quiz .opt:hover:not(:disabled) { border-color: var(--blue); }
+    .quiz .opt:focus-visible { outline: 3px solid #FBBF24; outline-offset: 2px; }
+    .quiz .opt:disabled { cursor: default; }
+    .quiz .opt.ok { border-color: #15803D; background: #F0FDF4; color: #14532D; font-weight: 700; }
+    .quiz .opt.no { border-color: #B91C1C; background: #FEF2F2; color: #7F1D1D; }
+    .quiz .fb { margin-top: 12px; font-size: 0.95rem; line-height: 1.55; padding: 12px 14px; border-radius: 10px; background: var(--bg-alt); }
+    .quiz .fb b { color: var(--navy); }
+    .quiz .nav { display: flex; justify-content: flex-end; margin-top: 14px; }
+    .quiz .btn[disabled] { opacity: .4; cursor: default; }
+    .quiz .score { font-family: var(--display); font-weight: 800; font-size: 2rem; color: var(--navy); }
+    .hist b { color: var(--navy); margin-right: 6px; }
+  </style>
+</head>
+<body>
+
+  <header class="top">
+    <div class="in">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 48 48" width="32" height="32" aria-hidden="true"><polygon points="24,2 44,14 44,34 24,46 4,34 4,14" fill="none" stroke="#fff" stroke-width="2.2" opacity="0.8"/><line x1="24" y1="14" x2="19" y2="28" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="24" y1="14" x2="29" y2="28" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><line x1="19" y1="28" x2="29" y2="28" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><line x1="24" y1="18" x2="24" y2="26" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/></svg>
+        <span><b>AEC STUDIO</b><small>Blog</small></span>
+      </a>
+      <nav><a href="/blog/">Blog</a><a href="/laudo-redutor-de-ajuste/">Laudos</a></nav>
+    </div>
+  </header>
+
+  <article>
+    <span class="kicker">Trilha 0 · Fundamentos jurídicos</span>
+    <h1>Due diligence imobiliária (1): o imóvel</h1>
+    <div class="meta"><span>Por Herbet Batista, engenheiro civil</span><span>Publicado em 20/12/2026</span><span>Atualizado em 20/12/2026 · Revisado por Herbet Batista</span><span>Leitura de 13 minutos</span></div>
+
+    <p class="answer">Due diligence do imóvel é a checagem que se faz antes de pagar o sinal para saber se aquele imóvel pode ser comprado sem surpresa. Ela responde a cinco perguntas: a cadeia de donos está correta? Há ônus ou garantias sobre ele? Há ações judiciais que podem tirá-lo do comprador? Há dívidas de IPTU ou de condomínio que passam para quem compra? E o imóvel que existe no local é o mesmo da matrícula e do cadastro da prefeitura? A matrícula é o centro dessa pesquisa, mas não é tudo: as dívidas do imóvel acompanham o comprador mesmo quando não aparecem nela.</p>
+
+    <div class="box30">
+      <b class="t">Em 30 segundos</b>
+      <ul>
+        <li><strong>Cadeia de donos.</strong> Um título falso lá atrás pode derrubar as vendas seguintes (Código Civil, art. 1.247, parágrafo único). Por isso a pesquisa volta no tempo, em geral 20 anos: é a chamada certidão vintenária.</li>
+        <li><strong>Ônus e ações.</strong> Penhoras, indisponibilidades, garantias e citações de ações sobre o imóvel devem estar na matrícula, e o que não está nela, em regra, não pode ser oposto a quem compra de boa-fé (Lei 13.097/2015, art. 54).</li>
+        <li><strong>IPTU acompanha o imóvel.</strong> Os débitos passam ao comprador, salvo se o título provar a quitação (Código Tributário Nacional, art. 130).</li>
+        <li><strong>Condomínio também.</strong> Quem compra a unidade responde pelas dívidas do vendedor com o condomínio, com multa e juros (Código Civil, art. 1.345).</li>
+        <li><strong>Papel e realidade.</strong> Área, construção e endereço precisam bater entre o local, a matrícula e o cadastro municipal. Diferença se resolve antes de comprar.</li>
+      </ul>
+    </div>
+
+    <div class="legal">
+      <b class="t">Base legal</b>
+      <ul>
+        <li>Código Civil (Lei 10.406/2002): arts. 1.225 (direitos reais), 1.238, 1.242 e 1.243 (usucapião), 1.245 a 1.247 (registro), 1.336 e 1.345 (dívidas de condomínio).</li>
+        <li>Lei 6.015/1973 (Registros Públicos): arts. 167, I, itens 5 e 21 (registro de penhoras e de citações), 167, II, item 4 (averbação de edificação), 176, §1º, II, item 3 (descrição do imóvel), 212 e 213 (retificação).</li>
+        <li>Lei 13.097/2015: art. 54 (concentração dos atos na matrícula), com a redação das Leis 14.382/2022 e 14.825/2024.</li>
+        <li>Lei 7.433/1985: arts. 1º, §2º (certidões consignadas na escritura), e 2º, §2º (declaração de quitação do condomínio). Decreto 93.240/1986: art. 1º, III e IV, e §§2º e 3º.</li>
+        <li>Lei 4.591/1964: arts. 4º, parágrafo único (prova de quitação com o condomínio), e 32, alínea c (histórico de 20 anos dos títulos, na incorporação). Lei 6.766/1979: art. 18, II (histórico de 20 anos dos títulos, no loteamento).</li>
+        <li>Código Civil de 1916 (Lei 3.071/1916): arts. 550 e 551, com a redação da Lei 2.437/1955 (prazos antigos da usucapião).</li>
+        <li>Código Tributário Nacional (Lei 5.172/1966): arts. 130 e 185.</li>
+        <li>Lei 8.009/1990: art. 3º, IV (bem de família e dívidas do próprio imóvel).</li>
+        <li>Lei Complementar 214/2025: arts. 265 e 266 (Cadastro Imobiliário Brasileiro, CIB).</li>
+        <li>CNJ, Código Nacional de Normas (Provimento 149/2023), art. 320-F, incluído pelo Provimento 188/2024 (consulta à Central Nacional de Indisponibilidade de Bens, CNIB).</li>
+      </ul>
+    </div>
+
+    <p>O artigo <a href="/blog/matricula-registro-de-imoveis/">A matrícula e o registro de imóveis</a> ensinou a ler uma matrícula, lançamento por lançamento, e o artigo <a href="/blog/como-se-adquire-um-imovel/">Como se adquire um imóvel</a> mostrou que o registro não cura um título ruim. Aqui essas duas lições viram método: o que conferir sobre o imóvel, em que ordem e por quê. A pessoa de quem se compra, o meio ambiente e o que se pode construir ficam para o artigo de due diligence de 23/12. Quais certidões pedir, onde tirá-las e quanto tempo valem é o assunto do curto de amanhã, 21/12.</p>
+
+    <h2>O ponto de partida: a concentração na matrícula</h2>
+    <p>Desde a Lei 13.097/2015, a regra é que o que pode atingir o comprador de um imóvel tem de estar na matrícula. O art. 54 diz que os negócios sobre o imóvel são eficazes contra atos jurídicos anteriores quando não estiverem registrados ou averbados na matrícula:</p>
+    <ol>
+      <li>a citação de ações reais ou pessoais reipersecutórias;</li>
+      <li>a constrição judicial, ou o aviso de que a execução foi admitida ou de que começou o cumprimento de sentença (Código de Processo Civil, art. 828);</li>
+      <li>restrições administrativas ou convencionais, indisponibilidades e outros ônus previstos em lei;</li>
+      <li>por decisão judicial, outra ação que possa levar o dono à insolvência (Código de Processo Civil, art. 792, IV);</li>
+      <li>por decisão judicial, qualquer constrição sobre o imóvel ou sobre o patrimônio do dono (incluído pela Lei 14.825/2024).</li>
+    </ol>
+    <p>O §1º completa: não se pode opor ao terceiro de boa-fé uma situação jurídica que não conste da matrícula. E o §2º, na redação da Lei 14.382/2022, diz que, para a validade do negócio ou para caracterizar a boa-fé do comprador, não se exigem certidões forenses ou de distribuidores judiciais, nem outros documentos além dos previstos na Lei 7.433/1985.</p>
+    <p>Isso dá peso enorme à matrícula, mas não a torna a única fonte. A própria lei tem ressalvas, e o artigo a seguir mostra quatro pontos que ficam fora dela:</p>
+    <ul>
+      <li>o §1º ressalva os casos da Lei de Falências (Lei 11.101/2005, arts. 129 e 130) e as aquisições e extinções de propriedade que não dependem de registro, como a usucapião;</li>
+      <li>a venda por quem deve tributos inscritos em dívida ativa é presumida fraudulenta pelo Código Tributário Nacional (art. 185), regra que não depende da matrícula. Esse risco é do vendedor e volta no artigo de 23/12;</li>
+      <li>as dívidas de IPTU e de condomínio passam para o comprador por força de lei, e não por estarem registradas;</li>
+      <li>a matrícula diz o que o imóvel deveria ser; o que ele é de fato só se vê no local.</li>
+    </ul>
+
+    <h2>1. A cadeia de donos</h2>
+    <p>A matrícula mostra quem é o dono hoje e, no campo do registro anterior, de onde ela veio. A pesquisa da cadeia de donos (a chamada cadeia dominial) segue essa linha para trás: cada transmissão tem de ter sido feita por quem era dono na época, com o título certo.</p>
+    <p>A razão está no Código Civil. Se o registro não exprimir a verdade, o interessado pode pedir a retificação ou a anulação, e, cancelado o registro, o verdadeiro dono pode reivindicar o imóvel, independentemente da boa-fé ou do título de quem comprou depois (art. 1.247, parágrafo único). Uma venda feita com procuração falsa há alguns anos, portanto, contamina as seguintes.</p>
+    <p>No mercado, essa pesquisa costuma ser chamada de <strong>certidão vintenária</strong>: pedem-se as matrículas e transcrições anteriores até cobrir 20 anos de história do imóvel. No Ceará, é assim que ela é conhecida. Não há, porém, uma lei ou norma que crie uma certidão com esse nome ou que exija 20 anos de pesquisa numa compra comum. O número vem de duas fontes:</p>
+    <ul>
+      <li><strong>O antigo prazo da usucapião.</strong> No Código Civil de 1916, a usucapião extraordinária exigia 20 anos de posse, pela redação que a Lei 2.437/1955 deu ao art. 550, e a ordinária, 10 anos entre presentes e 20 entre ausentes (art. 551). Cobrir 20 anos era cobrir o prazo mais longo de usucapião.</li>
+      <li><strong>Duas leis que pedem 20 anos.</strong> Para registrar uma incorporação, o incorporador apresenta o histórico dos títulos de propriedade do terreno dos últimos 20 anos, com as certidões dos registros (Lei 4.591/1964, art. 32, alínea c). Para registrar um loteamento ou desmembramento, o loteador apresenta o histórico dos títulos dos últimos 20 anos, com os comprovantes (Lei 6.766/1979, art. 18, II).</li>
+    </ul>
+    <p>Hoje, os prazos de usucapião são menores: 15 anos na extraordinária (Código Civil, art. 1.238) e 10 anos na ordinária, com justo título e boa-fé (art. 1.242), e o possuidor pode somar a sua posse à dos antecessores (art. 1.243). Passado esse tempo com posse mansa e contínua, uma falha mais antiga tende a ser coberta pela usucapião, que precisa, porém, ser reconhecida e registrada para virar matrícula limpa. Os 20 anos da prática continuam sendo uma margem segura, e são o que a lei exige se o terreno for usado para incorporar ou lotear.</p>
+    <p>O que olhar em cada elo:</p>
+    <ul class="check">
+      <li>Quem vendeu era o dono registrado naquele momento (continuidade).</li>
+      <li>O título tinha a forma exigida: escritura, contrato do banco, formal de partilha ou carta de sentença.</li>
+      <li>Venda feita por procurador: a procuração estava em vigor e dava poderes para vender aquele imóvel.</li>
+      <li>Imóvel recebido por herança: houve inventário e a partilha foi registrada antes da venda.</li>
+      <li>Matrícula aberta a partir de transcrição antiga, desmembramento ou loteamento: a origem foi conferida, com a certidão da transcrição ou da matrícula-mãe.</li>
+    </ul>
+
+    <h2>2. Ônus, garantias e restrições</h2>
+    <p>Ônus é tudo o que pesa sobre o imóvel em favor de outra pessoa. Alguns são direitos reais da lista do Código Civil (art. 1.225), como a hipoteca, o usufruto, a servidão e o direito do promitente comprador. Outros vêm de processos, como a penhora, o arresto e o sequestro, que também são registrados na matrícula (Lei 6.015, art. 167, I, item 5). O artigo <a href="/blog/propriedade-posse-direitos-reais/">Propriedade, posse e direitos reais</a> explicou cada um desses direitos; aqui interessa o que fazer quando eles aparecem.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>O que aparece na matrícula</th><th>O que significa para quem compra</th><th>O que pedir antes de fechar</th></tr></thead>
+        <tbody>
+          <tr><td>Hipoteca ou alienação fiduciária</td><td>O imóvel garante uma dívida. Na fiduciária, o dono registrado é o credor até a quitação.</td><td>Quitação do saldo no mesmo ato da compra e averbação do cancelamento, ou assunção da dívida com anuência do credor.</td></tr>
+          <tr><td>Usufruto</td><td>Outra pessoa tem o direito de usar o imóvel e receber os frutos dele, como aluguéis.</td><td>Renúncia ou extinção do usufruto averbada, ou compra consciente só da nua-propriedade.</td></tr>
+          <tr><td>Servidão</td><td>O imóvel suporta um uso em favor de um vizinho, como uma passagem ou uma tubulação.</td><td>Ver no local onde ela passa e se atrapalha o uso ou o projeto.</td></tr>
+          <tr><td>Promessa de compra e venda registrada</td><td>Outra pessoa já tem direito real à aquisição (Código Civil, art. 1.417).</td><td>Distrato ou cancelamento averbado antes de qualquer pagamento.</td></tr>
+          <tr><td>Penhora, arresto, sequestro, indisponibilidade ou aviso de execução</td><td>O imóvel está ligado a um processo e pode ser levado a leilão. A indisponibilidade impede o registro de títulos, mesmo já prenotados, salvo se a ordem judicial disser o contrário (Código Nacional de Normas, art. 320-I, §3º).</td><td>Análise com advogado; em geral, cancelamento averbado antes de pagar.</td></tr>
+          <tr><td>Cláusulas de inalienabilidade ou impenhorabilidade</td><td>Restrições impostas em doação ou testamento.</td><td>Ver com advogado o alcance e o prazo da cláusula antes de negociar.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>A indisponibilidade tem uma camada a mais. As ordens são lançadas na Central Nacional de Indisponibilidade de Bens (CNIB), pelo CPF ou CNPJ, e a consulta é obrigatória para tabeliães e registradores, com o resultado consignado no ato. Uma ordem na CNIB não impede o tabelião de lavrar a escritura, mas as partes precisam ser avisadas e a circunstância fica escrita nela (Código Nacional de Normas, art. 320-F e parágrafo único).</p>
+
+    <h2>3. Ações reais e reipersecutórias</h2>
+    <p>Ação real é a que discute o próprio direito sobre o imóvel, como uma reivindicatória ou uma usucapião. Ação pessoal reipersecutória é a que, mesmo nascendo de um contrato, busca a entrega do imóvel, como a de um comprador anterior que quer a escritura. As duas podem tirar o imóvel de quem compra.</p>
+    <p>A lei dá dois caminhos para torná-las públicas:</p>
+    <ul>
+      <li><strong>Na matrícula.</strong> A citação nessas ações pode ser registrada (Lei 6.015, art. 167, I, item 21). Registrada, ela atinge quem comprar depois (Lei 13.097, art. 54, I).</li>
+      <li><strong>Na certidão do Registro de Imóveis.</strong> O Decreto 93.240/1986, que regulamenta a Lei 7.433/1985, lista entre os documentos da escritura a certidão de ações reais e pessoais reipersecutórias e de ônus reais, expedida pelo Registro de Imóveis (art. 1º, IV). E o vendedor tem de declarar na escritura, sob pena de responsabilidade civil e penal, outras ações e ônus que conheça (art. 1º, §3º).</li>
+    </ul>
+    <p>O §2º do art. 54 da Lei 13.097 dispensa as certidões dos distribuidores judiciais para validar o negócio. Elas continuam sendo, porém, a forma de descobrir uma ação que ainda não chegou à matrícula. Uma ação reivindicatória recém-proposta pode não ter a citação registrada, e quem a descobre antes de pagar evita entrar num processo.</p>
+
+    <h2>4. Dívidas que acompanham o imóvel</h2>
+    <h3>IPTU e taxas</h3>
+    <p>Os créditos de impostos sobre a propriedade, como o IPTU, e as taxas por serviços ligados ao imóvel passam para o comprador, salvo quando o título trouxer a prova de quitação (Código Tributário Nacional, art. 130). Na arrematação em leilão judicial, a dívida se resolve no preço pago (parágrafo único). O comprador também é pessoalmente responsável pelos tributos dos bens que adquire (art. 131, I).</p>
+    <p>A Lei 7.433/1985 manda o tabelião consignar na escritura as certidões fiscais (art. 1º, §2º). O Decreto 93.240/1986 permite que o comprador dispense essas certidões, mas, nesse caso, ele responde pelos débitos fiscais que existirem (art. 1º, §2º). Dispensar a certidão para ganhar tempo é assumir uma dívida desconhecida.</p>
+
+    <h3>Condomínio</h3>
+    <p>O Código Civil é direto: o adquirente da unidade responde pelos débitos do vendedor com o condomínio, inclusive multas e juros (art. 1.345). A multa por atraso é de até 2% e os juros são os da convenção ou os da lei (art. 1.336, §1º). A Lei 4.591/1964 exige prova de quitação com o condomínio para vender a unidade (art. 4º, parágrafo único), e a Lei 7.433/1985 aceita como prova a declaração do próprio vendedor, feita sob as penas da lei e escrita na escritura (art. 2º, §2º).</p>
+    <p>Aqui está uma armadilha. A declaração do vendedor basta para a escritura, mas não muda o art. 1.345: se ela estiver errada, a dívida continua com a unidade, e quem paga ao condomínio é o novo dono, que depois cobra do vendedor. Por isso vale pedir, além da declaração, um documento do síndico ou da administradora com a situação da unidade, incluindo cotas extras já aprovadas e acordos em andamento.</p>
+
+    <div class="note"><strong>Nem o bem de família protege dessas dívidas.</strong> A Lei 8.009/1990 torna impenhorável o imóvel residencial da família, mas abre exceção para a cobrança de IPTU, taxas e contribuições devidas em função do próprio imóvel (art. 3º, IV). Uma dívida de IPTU ou de condomínio pode, portanto, levar o imóvel a leilão, mesmo que o novo dono more nele.</div>
+
+    <h2>5. Situação cadastral e física</h2>
+    <p>O imóvel existe em três lugares: na matrícula, no cadastro da prefeitura (a inscrição imobiliária, que é a base do IPTU) e no chão. A due diligence confere se os três contam a mesma história. É a parte em que o trabalho do engenheiro pesa mais.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Conferência</th><th>Onde olhar</th><th>Se não bater</th></tr></thead>
+        <tbody>
+          <tr><td>Área e medidas do terreno</td><td>Descrição da matrícula (Lei 6.015, art. 176, §1º, II, item 3) e medição no local</td><td>Retificação, no cartório ou na Justiça, com planta e memorial assinados por profissional habilitado, com ART (arts. 212 e 213)</td></tr>
+          <tr><td>Confrontações e muros</td><td>Matrícula, matrículas dos vizinhos e levantamento no local</td><td>Muro fora da divisa pede retificação ou acordo com o vizinho antes de projetar</td></tr>
+          <tr><td>Construção existente</td><td>Averbação da edificação na matrícula (art. 167, II, item 4) e área construída no cadastro municipal</td><td>Construção sem averbação, ou maior que a averbada, precisa de habite-se e averbação antes da compra ou de um financiamento</td></tr>
+          <tr><td>Endereço e inscrição</td><td>Matrícula, carnê do IPTU e placa da rua</td><td>Averbação de mudança de nome de rua ou de numeração; atualização do cadastro</td></tr>
+          <tr><td>Quem ocupa o imóvel</td><td>Visita ao local</td><td>Ocupante sem relação com o vendedor pode ter posse e até direito à usucapião: avaliar com advogado</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Para imóveis rurais, a descrição precisa ainda do georreferenciamento, com memorial assinado por profissional habilitado e coordenadas ligadas ao Sistema Geodésico Brasileiro, exigido nas transferências nos prazos fixados pelo Poder Executivo (art. 176, §§3º e 4º).</p>
+    <p><strong>O cadastro está mudando.</strong> A Lei Complementar 214/2025, da reforma tributária, criou o Cadastro Imobiliário Brasileiro (CIB), dentro do Sinter, o sistema da Receita Federal que reúne dados de cartórios e prefeituras. Todo imóvel urbano e rural deve ser inscrito nele, e o código CIB deve constar dos documentos de obra expedidos pelo município (art. 265). A lei deu às capitais 12 meses e aos demais municípios 24 meses para incluir o código em seus sistemas (art. 266). Na prática, a conferência entre matrícula e cadastro vai ganhar um número comum aos dois.</p>
+
+    <h2>Exemplo em Fortaleza (hipotético)</h2>
+    <p>Este exemplo é hipotético. Os nomes, os lançamentos e os valores foram montados para mostrar o método; não se referem a um imóvel real.</p>
+    <p>Lucas quer comprar um apartamento de 3 quartos num condomínio no bairro Cocó, em Fortaleza, por R$ 650 mil. Antes do sinal, um engenheiro faz a due diligence do imóvel:</p>
+    <ol>
+      <li><strong>Cadeia de donos.</strong> A matrícula da unidade foi aberta em 2009, no registro da instituição do condomínio, a partir da matrícula do terreno. Desde então houve duas vendas, ambas por escritura, cada uma feita pelo dono registrado. A matrícula do terreno foi aberta em 2004, com a compra pela incorporadora, a partir de uma transcrição de 1998 em nome do dono anterior, que também foi conferida. São mais de 20 anos de cadeia conferida: a certidão vintenária está completa.</li>
+      <li><strong>Ônus.</strong> Há uma alienação fiduciária a um banco, de 2016, sem cancelamento. A vendedora ainda paga o financiamento. Solução: o saldo será quitado com o dinheiro de Lucas no dia da escritura, e o banco emitirá o termo de quitação para averbar o cancelamento.</li>
+      <li><strong>Ações.</strong> Nenhuma citação ou constrição averbada. As certidões dos distribuidores não mostram ação sobre o imóvel.</li>
+      <li><strong>IPTU.</strong> A certidão de débitos do imóvel na Secretaria Municipal das Finanças (Sefin) mostra dois exercícios em aberto, de R$ 1.900 cada. Pelo art. 130 do CTN, sem quitação no título, a dívida passaria a Lucas. Solução: a vendedora quita antes, e a certidão negativa entra na escritura.</li>
+      <li><strong>Condomínio.</strong> A vendedora declara estar em dia, mas a administradora informa três cotas atrasadas e uma cota extra aprovada em assembleia para a reforma da fachada. Pelo art. 1.345 do Código Civil, as atrasadas seguiriam com a unidade. Solução: quitação antes da escritura e cláusula no contrato sobre quem paga a cota extra.</li>
+      <li><strong>Situação física.</strong> A matrícula e o cadastro da prefeitura indicam 98 m² de área privativa, e a medição no local confere. Uma vaga de garagem citada no anúncio, porém, não aparece na matrícula nem na convenção como vinculada à unidade. Solução: o preço é renegociado ou a vendedora comprova o direito à vaga antes do fechamento.</li>
+    </ol>
+    <p>Resultado: o negócio pode seguir, com três condições escritas no compromisso (quitação do banco, do IPTU e do condomínio) e uma questão a resolver (a vaga). O que falta conferir é a vendedora, nas certidões pessoais, assunto do artigo de 23/12.</p>
+
+    <h2>Como aplicar</h2>
+    <ul class="check">
+      <li>Peça a certidão de inteiro teor da matrícula antes de qualquer sinal e leia do primeiro ao último lançamento.</li>
+      <li>Peça a certidão vintenária: as matrículas e transcrições anteriores até cobrir 20 anos de cadeia de donos.</li>
+      <li>Liste cada ônus e procure a averbação que o cancela. Sem cancelamento, condicione o pagamento à baixa.</li>
+      <li>Não dispense a certidão de débitos do IPTU: quem dispensa responde pela dívida.</li>
+      <li>No condomínio, peça a declaração do vendedor e também um documento da administradora, com cotas extras e acordos.</li>
+      <li>Vá ao local com a matrícula na mão: meça, confira muros, construção, vaga e quem ocupa.</li>
+      <li>Escreva no compromisso de compra e venda cada pendência encontrada e quem resolve, com prazo.</li>
+    </ul>
+
+    <h2>Para aprofundar</h2>
+    <ul>
+      <li>Marcos da Costa Salomão e Christiano Cassettari, <em>Registro de Imóveis</em> (Coleção Cartórios): matrícula, ônus, princípio da concentração e retificação.</li>
+      <li>Caio Mário da Silva Pereira, <em>Condomínio e Incorporações</em>, atualizado por Melhim Chalhub e André Abelha (Forense): obrigações do condômino e despesas do condomínio.</li>
+      <li>A própria Lei 13.097/2015, arts. 54 a 58, no texto do Planalto, e as publicações do Instituto de Registro Imobiliário do Brasil (IRIB).</li>
+    </ul>
+
+    <section class="quiz" id="quiz" aria-label="Quiz de revisão">
+      <span class="k">Teste o que você aprendeu</span>
+      <h2>Quiz: 10 perguntas</h2>
+      <p class="sub">Escolha uma resposta para ver a explicação e o artigo da lei. Nada é gravado.</p>
+      <div class="bar" aria-hidden="true"><i></i></div>
+      <div class="qbody" aria-live="polite"></div>
+      <noscript><p>Ative o JavaScript para fazer o quiz.</p></noscript>
+    </section>
+    <script>
+    (function () {
+      var Q = [{"q": "Por que a due diligence do imóvel olha a cadeia de donos, e não só o dono atual?", "o": ["Porque o cartório só emite certidão de quem já vendeu o imóvel", "Porque, cancelado um registro antigo, o verdadeiro dono pode reivindicar o imóvel mesmo de quem comprou de boa-fé depois", "Porque o ITBI é calculado sobre todas as vendas anteriores", "Porque a lei exige 20 anos de certidões em toda escritura"], "a": 1, "e": "Código Civil, art. 1.247, parágrafo único: cancelado o registro, o proprietário pode reivindicar o imóvel, independentemente da boa-fé ou do título do terceiro adquirente."}, {"q": "No Ceará, a pesquisa da cadeia de donos é chamada de certidão vintenária e cobre 20 anos. De onde vem esse número?", "o": ["De uma lei federal que exige 20 anos de certidões em toda compra", "Do antigo prazo de 20 anos da usucapião extraordinária, no Código Civil de 1916, e das leis de incorporação e de loteamento, que pedem 20 anos de histórico", "Do prazo de validade da matrícula", "Do prazo de prescrição do IPTU"], "a": 1, "e": "Não há norma que exija 20 anos numa compra comum. O número vem do art. 550 do Código Civil de 1916 (20 anos, pela Lei 2.437/1955) e das exigências de histórico de 20 anos dos títulos na incorporação (Lei 4.591/1964, art. 32, c) e no loteamento (Lei 6.766/1979, art. 18, II)."}, {"q": "Pela Lei 13.097/2015, o que, em regra, pode ser oposto a quem compra um imóvel de boa-fé?", "o": ["Qualquer ação contra o vendedor, em qualquer tribunal", "Só o que estiver registrado ou averbado na matrícula", "Só as dívidas do vendedor com bancos", "Nada: a compra registrada é sempre definitiva"], "a": 1, "e": "Lei 13.097/2015, art. 54 e §1º: não se pode opor ao terceiro de boa-fé situação jurídica que não conste da matrícula, com ressalvas como as da Lei 11.101/2005 e as aquisições que independem de registro."}, {"q": "Depois da Lei 14.382/2022, as certidões dos distribuidores judiciais…", "o": ["São obrigatórias para registrar a escritura", "Não são exigidas para a validade do negócio nem para caracterizar a boa-fé do comprador", "Foram substituídas pela certidão de IPTU", "Só valem se forem emitidas pelo tabelião"], "a": 1, "e": "Lei 13.097/2015, art. 54, §2º, com a redação da Lei 14.382/2022. Mesmo assim, o artigo mostra que elas ajudam a descobrir uma ação que ainda não chegou à matrícula."}, {"q": "Lucas compra um apartamento sem que a escritura traga prova de quitação do IPTU. Havia dois anos em aberto. Quem responde por essa dívida?", "o": ["Só a vendedora, porque o débito é anterior", "Lucas, porque o crédito do imposto passa ao adquirente", "A prefeitura perde o crédito com a venda", "O tabelião que lavrou a escritura"], "a": 1, "e": "Código Tributário Nacional, art. 130: os créditos de impostos sobre a propriedade sub-rogam-se na pessoa do adquirente, salvo quando conste do título a prova de quitação."}, {"q": "O comprador pode dispensar a certidão fiscal do imóvel urbano na escritura?", "o": ["Não, a lei proíbe a dispensa", "Sim, mas aí ele responde pelos débitos fiscais que existirem", "Sim, e a dívida fica com o tabelião", "Sim, e a dívida é cancelada"], "a": 1, "e": "Decreto 93.240/1986, art. 1º, §2º: o adquirente pode dispensar a apresentação das certidões fiscais, mas responde, nos termos da lei, pelos débitos que existirem."}, {"q": "Sobre as dívidas de condomínio de uma unidade vendida, o Código Civil diz que…", "o": ["Ficam sempre com o vendedor", "O adquirente responde por elas, inclusive multas e juros", "Só passam ao comprador se estiverem na matrícula", "Prescrevem com a venda"], "a": 1, "e": "Código Civil, art. 1.345: o adquirente de unidade responde pelos débitos do alienante em relação ao condomínio, inclusive multas e juros moratórios."}, {"q": "Para a escritura, a declaração do vendedor de que está em dia com o condomínio…", "o": ["Não tem valor nenhum", "Vale como prova de quitação, mas não afasta a responsabilidade do comprador pelo art. 1.345 se estiver errada", "Transfere a dívida ao síndico", "Só vale se tiver firma reconhecida por duas testemunhas"], "a": 1, "e": "Lei 7.433/1985, art. 2º, §2º, aceita a declaração do alienante como prova de quitação (Lei 4.591/1964, art. 4º, parágrafo único). Se ela estiver errada, a dívida continua com a unidade (Código Civil, art. 1.345)."}, {"q": "O imóvel é bem de família e tem dívida de IPTU. Ele pode ser penhorado por essa dívida?", "o": ["Não, o bem de família é sempre impenhorável", "Sim: a lei abre exceção para impostos, taxas e contribuições devidas em função do próprio imóvel", "Só se a dívida passar de 30 salários mínimos", "Só se o dono tiver outro imóvel"], "a": 1, "e": "Lei 8.009/1990, art. 3º, IV: a impenhorabilidade não vale para a cobrança de impostos predial ou territorial, taxas e contribuições devidas em função do imóvel familiar."}, {"q": "A medição no local mostra o terreno maior que a área da matrícula. Qual é o caminho previsto na Lei 6.015?", "o": ["Atualizar só o carnê do IPTU", "Retificação, com planta e memorial assinados por profissional habilitado, com ART", "Nova escritura com a área correta, sem passar pelo cartório de registro", "Nada: vale a área do local"], "a": 1, "e": "Lei 6.015/1973, arts. 212 e 213: medidas e confrontações se corrigem por retificação, e a alteração exige planta e memorial descritivo assinados por profissional habilitado, com ART."}];
+      var root = document.getElementById('quiz'), body = root.querySelector('.qbody'), bar = root.querySelector('.bar i');
+      var i = 0, hits = 0;
+      function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+      function show() {
+        bar.style.width = (i / Q.length * 100) + '%';
+        if (i === Q.length) {
+          var msg = hits >= 9 ? 'Excelente. Você domina o assunto.' : hits >= 7 ? 'Muito bom. Releia os pontos que errou.' : 'Vale reler o artigo e tentar de novo.';
+          body.innerHTML = '<p class="qn">Resultado</p><p class="score">' + hits + ' de ' + Q.length + '</p><p>' + msg + '</p><div class="nav" style="justify-content:flex-start"><button type="button" class="btn btn-navy" id="qre">Refazer o quiz</button></div>';
+          document.getElementById('qre').onclick = function () { i = 0; hits = 0; show(); root.scrollIntoView({ behavior: 'smooth' }); };
+          return;
+        }
+        var q0 = Q[i], ord = q0.o.map(function (_, k) { return k; });
+        for (var j = ord.length - 1; j > 0; j--) { var r = Math.floor(Math.random() * (j + 1)), t = ord[j]; ord[j] = ord[r]; ord[r] = t; }
+        var q = { q: q0.q, e: q0.e, o: ord.map(function (k) { return q0.o[k]; }), a: ord.indexOf(q0.a) };
+        var h = '<p class="qn">Pergunta ' + (i + 1) + ' de ' + Q.length + '</p><p class="qt">' + esc(q.q) + '</p><div class="opts">';
+        q.o.forEach(function (t, k) { h += '<button type="button" class="opt" data-k="' + k + '">' + esc(t) + '</button>'; });
+        h += '</div><div class="fb" hidden></div><div class="nav"><button type="button" class="btn btn-navy" id="qnx" disabled>' + (i + 1 === Q.length ? 'Ver resultado' : 'Próxima') + '</button></div>';
+        body.innerHTML = h;
+        var opts = body.querySelectorAll('.opt'), fb = body.querySelector('.fb'), nx = document.getElementById('qnx');
+        opts.forEach(function (b) {
+          b.onclick = function () {
+            var k = +b.getAttribute('data-k'), ok = k === q.a;
+            if (ok) hits++;
+            opts.forEach(function (x) { x.disabled = true; });
+            opts[q.a].classList.add('ok');
+            if (!ok) b.classList.add('no');
+            fb.innerHTML = '<b>' + (ok ? 'Certo.' : 'Não é essa.') + '</b> ' + esc(q.e);
+            fb.hidden = false; nx.disabled = false; nx.focus();
+          };
+        });
+        nx.onclick = function () { i++; show(); };
+      }
+      show();
+    })();
+    </script>
+
+
+    <p>Se você vai comprar um imóvel ou um terreno e quer uma due diligence com conferência no local, fale comigo.</p>
+    <div class="btns">
+      <a class="btn btn-wa" data-lead="blog_due_diligence_imovel" href="https://wa.me/5585991274802?text=Ol%C3%A1%2C%20li%20o%20artigo%20sobre%20due%20diligence%20do%20im%C3%B3vel%20e%20quero%20conversar%20sobre%20uma%20compra." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+
+    <div class="author">
+      <img class="av" src="/img/herbet-batista.jpg" width="72" height="72" alt="Foto de Herbet Batista" loading="lazy" decoding="async" />
+      <p><b>Herbet Batista</b> é engenheiro civil pela Universidade Federal do Ceará (CREA-CE 381.079) e especialista em Projetos Urbanos para Loteamentos e Condomínios Urbanísticos (pós-graduação lato sensu, Faculdade Unyleya, 2026). Tem certificações em valuation e métricas de valor (USP/ESALQ) e em viabilidade de empreendimentos e incorporações (FGV). Atua em incorporação e loteamentos e faz avaliações de imóveis no Ceará.</p>
+    </div>
+
+    <h2 style="font-size:1.1rem">Fontes</h2>
+    <ul class="sources">
+      <li><a href="https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm" target="_blank" rel="noopener">Código Civil, texto compilado (Planalto)</a></li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm" target="_blank" rel="noopener">Lei 6.015/1973, Registros Públicos, texto compilado (Planalto)</a></li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13097.htm" target="_blank" rel="noopener">Lei 13.097/2015, arts. 54 a 58 (Planalto)</a></li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14382.htm" target="_blank" rel="noopener">Lei 14.382/2022, Serp (Planalto)</a></li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l7433.htm" target="_blank" rel="noopener">Lei 7.433/1985, requisitos da escritura (Planalto)</a></li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/decreto/antigos/d93240.htm" target="_blank" rel="noopener">Decreto 93.240/1986, regulamento da Lei 7.433 (Planalto)</a></li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l4591.htm" target="_blank" rel="noopener">Lei 4.591/1964, condomínio e incorporações (Planalto)</a></li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l6766compilado.htm" target="_blank" rel="noopener">Lei 6.766/1979, parcelamento do solo, texto compilado (Planalto)</a></li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l3071.htm" target="_blank" rel="noopener">Código Civil de 1916, arts. 550 e 551 (Planalto)</a></li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm" target="_blank" rel="noopener">Código Tributário Nacional, texto compilado (Planalto)</a></li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l8009.htm" target="_blank" rel="noopener">Lei 8.009/1990, bem de família (Planalto)</a></li>
+      <li><a href="https://www.planalto.gov.br/ccivil_03/LEIS/LCP/Lcp214compilado.htm" target="_blank" rel="noopener">Lei Complementar 214/2025, texto compilado (Planalto)</a></li>
+      <li><a href="https://www.registrodeimoveis.org.br/provimento-188-cnj" target="_blank" rel="noopener">CNJ, Provimento 188/2024 (CNIB 2.0), texto publicado pelo Registro de Imóveis do Brasil</a></li>
+      <li><a href="https://cnbsp.org.br/2024/12/11/cnj-publica-provimento-no-188-2024-que-trata-sobre-o-funcionamento-da-central-nacional-de-indisponibilidade-de-bens-cnib-2-0/" target="_blank" rel="noopener">Colégio Notarial do Brasil, Seção SP: resumo do Provimento 188/2024</a></li>
+    </ul>
+    <div class="hist"><b>Histórico de revisões</b> 20/12/2026: primeira versão.</div>
+    <p class="disc">Informações conferidas em fontes oficiais até 19/12/2026. Este artigo é informativo e não substitui a orientação de advogado ou do cartório de registro de imóveis para um caso concreto.</p>
+  </article>
+
+  <footer>
+    <div class="in">
+      <p><b style="color:#fff">AEC Studio</b> — Engenharia e Avaliações Imobiliárias. WhatsApp <a data-lead="rodape_whatsapp" href="https://wa.me/5585991274802" target="_blank" rel="noopener">(85) 99127-4802</a> · <a href="/">Site principal</a> · <a href="/blog/">Blog</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href*="wa.me"]').forEach(function (a) {
+      a.addEventListener('click', function () { window.aecTrackLead(a.getAttribute('data-lead') || 'whatsapp'); });
+    });
+  </script>
+</body>
+</html>
